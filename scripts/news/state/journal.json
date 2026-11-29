@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-28T14:19:10.352Z",
+  "updatedAt": "2026-11-29T14:21:17.689Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -1980,6 +1980,32 @@
         "Owr7uHoMHBMw5WQYUMLEDiq+vs0W/QxeSTrK3DKnxMpHvBw6x+Az3aj8+kYcL9MV5xPXMuE/S7zjsrIGR+4KEixDKTWDA6Zc+xIqNyboB94AutlOwC0vqTIIPgfIrLS6xDJh3kvqKrf0aUjAYsq5LS0OwvjdqjHgT9K20uIMFj8V70gpNUtRS6r738DtRv8nNSU34Ey6YLUAKTelqPApUabrxffV0zFb1Ou6+vFCCjLlJlFM4ArA1Ny9oBQ01/UwtaH6GvJNPAwnwDstD/uvNuU3IbrKLvfq1CsHBUXuM8nKITXX1Rjvu73dvafr/z3YwdoD1gq9xBDXNhm7yKPiES1hxQkM/E4iLRTW3tS2rRoi1unnEl7I5/sUEC0r//RR3+XhsRTOOTXdOurtLso4Jr4yHEL+FFI4zuQ5SOIR1dGe0u/e9wwD3iIIRM3PG7b9zS7LozE5qCT69i/xp1VGgUhNyBHG5D9Gv9kRPwls/AUWpDoqv/nwrtge5QAYNCAs",
         "L+vc/D4jLkVY+W31KNjdJyGsq+Qi6AZ1V1vS7S2ov8pPmxc50NU/t6cAKSRDMPEz6Qa3MeBeTLm6rcMiTfkDEzE8GBar+Lco7P47QjfR78vapc9YuxwqrEDkTh3npcWqrjE9zmK7Sr/ZSSm2f7THKicAt+PxqFbfP9iw2LIMLTgi3UEwQURfYcAXAJv0a90XJy0n3V3HXtEZATqYoupHPbPmtAe+1iBc497PGus/9C/JJ2Yjx/TKstTBrhok69ATn6kAHtg3UCQ3wh0VKv+2V+svFrTJMAfa5kUAFVjtKc3pKTHlzi3kw8TMssDy8CbTldgZAB7E4QDWQS+9wKnI9TBhwg823zRGPfnN1Kj2lhoq6ub6Emuw1hvsExo1DeZC597StQXHVBq/UuH3G84hNsU5HksaIUVRyvX+Wewa3tupvgnR+x8N9hz0L9KtH70G+R2juS47qwvY+SLPoUZNkEZL1hrA92Ivus0LUBRp9gFEtiZPxQHjvdsf6PEtSGM2",
         "JOgE3Ff1DzNY4Xz1P8/rDyS7mMEZAOxjTWHq+Smsxs9Juxwpv91G2aofCiJXP+8+6wzVP/4zL8zslLkmN+QRElUpCBG2ArpF7wRXCDOyEMryous+1Rs8oUHxOi/QnrWgvwxI32XuXa/nWgy1fLTEJTgmuNkGojzlN8iQ2coDHlAX6V4pPUxNd7sQCMLUSfsUO1s17l7HWcb9Ez+Zps9AW7/s0OK12S5rvu68H8hO5kzHGVNBtAbR0ODFuC4v7sYfqZrnB9YwOCEwx0gdFfO0Od09GaLcJOzL4EvfBmkEUKrjDi/g5D3p3anco7UDFSjDk90n8hLF4/vPQEOvtr+9GEFkrOce804gMhuk18zumSkTz87aHX+U2S/6AEU/8+I77N3RnhK6UyD5OtX3/OQkKZkeGj8hG0tKxPUjZb/94cTWqPvr/DDr/isISv7FMaDz1Squoxwvwifm6hThuipSniNMzzW/7DhKtggPVQ5jCRVKvAwnthn8x9RT0ckZOi47"
+      ]
+    },
+    {
+      "id": "39bbf0776b38",
+      "publishedAt": "2026-11-29T14:21:17.688Z",
+      "title": "Latvia s Top Court Maintains Gambling Venue Restrictions in Riga",
+      "lang": "en",
+      "voices": 2,
+      "groups": [
+        "gamblingnews",
+        "igamingbusiness"
+      ],
+      "sources": [
+        {
+          "source": "gamblingnews",
+          "url": "https://www.gamblingnews.com/news/latvias-top-court-maintains-gambling-venue-restrictions-in-riga"
+        },
+        {
+          "source": "igamingbusiness",
+          "url": "https://igamingbusiness.com/legal-compliance/latvian-court-upholds-riga-restrictions-on-gambling-venues"
+        }
+      ],
+      "centroid": "HQvSxSPsUDos80UEQLPfJD7U99007vMpU1HEBiK8wPE0ry4ygedM35cUJWI/KtZGzfKlRhopKsDf094IcPHWKjpFNjqt2sdQKcPrQhwE/szH0tc3wS87tl/JGkrOA7al1yFYvmXTJqXVIRjwPdX8GC4voMUDwyfhQu3LqtkbyTBZ7CM7PBE6Urj93uDmI+UMSU1J4GL8ML0oIEOsyucUGMTniuq35ylDrvXmBvVh3ie7Kj4v9Nbgo9DpkPsH1ORIzpvENLUOEigZvRAWLOTZUuMzDsi7RgEH60DGG1rZGMjWHljh1BL888Ptxan4FC63p/Aa+C7e7R7pKgnj0djmDD4p9i8W4kwcHe3fxenXvEM44eMI8jqn0kUYKC4G+sBRy+HDwSbsLh73Oa0G/80tMs4hFS4SJjcq1/wkTAwq5czDyPXDJhAe6BkEPua7Rprs1uu5wQAz0xsV6wHnvCVojVAyyBWY7ls45ersKiJa0cc/qTUm3Ozz6cwt7eZIVhQ6",
+      "vectors": [
+        "FAbX4CfyQDQ25EUAMq/fKzXT5+U59fEVRUbABy3Dv/MsvBgcgfNW1p8OIWVHKNtNyf2lNxweKKrj2ecJZfDYIi86ODim3MhbJcnhOh4E98jPx+IxuD0ut1++FzzZ/rmd2RpRwWTjKanbLyD2N9j3D0QkpsgCuibqWu7TodwUuSdJ9RMyMxA6UK350t3sHOoQOUZX4VgDOrkuHjqq0vMSHtXojfK26DQ/vPDeFeNb1hS7IDwx6tPipsvdigAJwO1G1qvQM7wLDSkVuwkXL9foZeclB7+vRQ8K9D3QJF/dFMrYLlfn0B7+/cntubHqFzK5o/QfBCTZ8RzKLAn0yNjsFT80+z4n50cgIPLzzf7bv0om3toK7jSm00AZHioDAbZO1uC70yb0KRnsPbYO/tcjLdUWDDEVOy8y4fkhQwgq1czUvPvDJg0m8RTyMOnJPZrz7vexzP4n1ycO8A7xyClhiU0yvx+u6GA34Oz1IjFgx9k/tzYn0fjq6sgm6O5NRQc8",
+        "JhDNqB/lYEAhA0UJTrjfG0fVCdQu5vU/YVzIBRa1wu88oUZJgdpB6Y8ZKV83LNI/0eelVhg1LdfazNMHfPLVM0ZRMzy218ZELb72ShoFBtG/3so9yyFJtF/VHFrCCbOt1Chgu2bDIqDPEg/pQ9MBIxU6mcIEzCjXKO3Ds9cj2Ttr4TRGRhI6VMUC7OPfKeEIWlU63m31JcAhIU2vwtoWE7HmiOC55x5IoPvt9Qhn5zq8NEEt/9reodb2l/YG6ttKxYu4Nq4QFygevxcUKPPIPuBBFNHHRvIF4kS7EVTVG8bUDVja2gX56L3s0aEGEim1qu0V7Djj6iAKKAjS3NngAj0e8h8E3FIXGujLvtPTuTtM5e4G9kGn0kkXMjEK8stUwOLMriXkMiMCNKT+/8Q5OMctHSoODz8izP4mVRAq9s2w1fDDJRMU3R8XTeOtT5nkvd/CtANAzg8c5fTdsCBvkVQz0gyB9FU56ujkMhJS3LM/mjQk6OD959A08t5DZyI4"
       ]
     }
   ]
