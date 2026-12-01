@@ -1,4 +1,17 @@
+<!--
+  Иконка сайта. Цвета повторяют токены темы числами: фон — mark (#0f5c4e),
+  цифра — paper (#f4f5f2); в отдельном файле CSS-переменных нет. Прежняя
+  иконка была золотой на тёмном — палитра, от которой тема ушла, — и именно её
+  поисковик показывал рядом с названием сайта в выдаче.
+
+  Базовая линия стоит на y=21, а не у нижнего края: в Georgia семёрка
+  минускульная и опускается ниже строки. При таком положении она по центру,
+  а запасной шрифт с обычной «высокой» семёркой всё ещё помещается в квадрат.
+
+  Меняя её, пересоберите public/favicon.ico: его запрашивают браузеры без
+  поддержки SVG-иконок, и он должен совпадать с этой.
+-->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="7" fill="#e8b34a"/>
-  <text x="16" y="25" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="900" fill="#0c0e14">7</text>
+  <rect width="32" height="32" rx="7" fill="#0f5c4e"/>
+  <text x="16" y="21" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#f4f5f2">7</text>
 </svg>
