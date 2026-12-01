@@ -1,0 +1,495 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { isLanguage, HTML_LANG, type Language } from '../../../i18n/languages';
+import { path } from '../../../i18n/utils';
+import { useTranslations } from '../../../i18n/ui';
+import { breadcrumbs } from '../../../lib/schema';
+import ResponsibleGaming from '../../../components/ResponsibleGaming.astro';
+import RelatedTools from '../../../components/RelatedTools.astro';
+import { TOOLS_INDEX_TITLE } from '../../../data/tools';
+import { drawdown } from '../../../lib/kelly';
+
+/**
+ * Калькулятор критерия Келли — шестой инструмент.
+ *
+ * Чужие калькуляторы Келли отвечают на вопрос «сколько ставить». Этот отвечает
+ * на другой: насколько ответ зависит от оценки вероятности, которую ввёл сам
+ * игрок. Отсюда три вещи, которых у них нет: диапазон ставки при ошибке
+ * оценки, предупреждение, когда внутри этой ошибки преимущества может не быть
+ * вовсе, и вероятность потерять половину банкролла для выбранной доли Келли.
+ *
+ * Позиция инструмента: Келли — тормоз, а не педаль газа. Поэтому по умолчанию
+ * стоит четверть Келли, а не полный; выше полного настройки нет вообще; в
+ * результатах нет ни «заработка», ни прогноза в деньгах — только размер
+ * ставки, рост за ставку в процентах и вероятность просадки. Спецификация и
+ * проверочные числа — docs/seo/tool-specs/kelly-calculator.md, формулы —
+ * src/lib/kelly.ts, гейт — scripts/verify-kelly.mjs.
+ */
+
+const { lang } = Astro.params as { lang: Language };
+if (!isLanguage(lang)) return Astro.rewrite('/404');
+
+const t = useTranslations(lang);
+
+type Copy = {
+  title: string; metaTitle?: string; description: string; lede: string;
+  format: string; decimal: string; american: string; fractional: string;
+  odds: string; prob: string; probHint: string; marginLink: string;
+  bankroll: string; fraction: string; quarter: string; half: string; full: string;
+  error: string; errorHint: string;
+  stake: string; stakeOf: string; breakEven: string; edge: string;
+  range: string; rangeHint: string;
+  growth: string; growthOf: string; halving: string; halvingHint: string;
+  noEdge: string; fragile: string; overbet: string;
+  exampleNote: string; disclaimer: string;
+  blocks: { h2: string; body: string }[];
+  tableTitle: string; tableCols: [string, string, string]; tableNote: string;
+  after: { h2: string; body: string };
+  faqTitle: string; faq: { q: string; a: string }[];
+  sources: string;
+};
+
+/**
+ * Копия — только для индексируемой пары en/es, как у калькулятора лотереи:
+ * остальные пять локалей закрыты `noindex, follow` и отдают английский текст.
+ */
+type CopyLang = 'en' | 'es';
+
+const COPY: Record<CopyLang, Copy> = {
+  en: {
+    title: 'Kelly criterion calculator',
+    metaTitle: 'Kelly criterion calculator: stake, error band, drawdown',
+    description: 'Kelly stake for a bet from the odds, your win probability and bankroll: fractional Kelly, the stake range if your estimate is off, and the chance of halving your bankroll.',
+    lede: 'The Kelly criterion gives the largest stake that is not self-destructive, assuming your probability estimate is right. It is not a way to win: with no real edge, its answer is zero.',
+    format: 'Odds format', decimal: 'Decimal', american: 'American (moneyline)', fractional: 'Fractional',
+    odds: 'Odds', prob: 'Your win probability, %',
+    probHint: 'No estimate? Remove the margin from a market first:', marginLink: 'margin calculator',
+    bankroll: 'Bankroll', fraction: 'Kelly fraction',
+    quarter: 'Quarter Kelly (0.25)', half: 'Half Kelly (0.5)', full: 'Full Kelly (1)',
+    error: 'How far off could your estimate be? Points',
+    errorHint: 'Try 3 and watch the warning appear.',
+    stake: 'Stake', stakeOf: 'of the bankroll',
+    breakEven: 'Break-even probability', edge: 'Edge per unit staked',
+    range: 'Stake range within your margin of error',
+    rangeHint: 'The same Kelly fraction, with the probability moved down and up by the points above.',
+    growth: 'Expected growth per bet', growthOf: 'of full-Kelly growth',
+    halving: 'Chance of ever halving the bankroll',
+    halvingHint: 'Continuous-time approximation (Thorp): an order of magnitude, not a promise.',
+    noEdge: 'No edge at these odds: your probability is not above break-even. Kelly’s answer is to bet nothing.',
+    fragile: 'Within your own margin of error this bet may have no edge. Kelly’s answer to “no edge” is: bet nothing.',
+    overbet: 'If your estimate is {e} points too high, this stake shrinks your bankroll on average.',
+    exampleNote: 'The pre-filled example assumes you know something the market does not: a 2.4-point edge. Most bettors have none; see the margin check below.',
+    disclaimer: 'The calculator sizes a stake under your own assumptions; it is neither a forecast nor advice. If the probability estimate is wrong, everything that follows from it is wrong.',
+    blocks: [
+      {
+        h2: 'How the Kelly stake is calculated',
+        body: 'Full Kelly fraction: f* = (p × d − 1) ÷ (d − 1), where p is your win probability and d the decimal odds. A positive result is the share of the bankroll to stake; zero or less means there is no edge and nothing to stake. Fractional Kelly multiplies that share by a factor below one.',
+      },
+      {
+        h2: 'Worked example: +110 at a 50% estimate',
+        body: 'Decimal odds 2.10 (+110 American), win probability 50%, bankroll 1,000. Break-even is 1 ÷ 2.10 = 47.62%, the edge is 5.0% per unit staked and full Kelly is 0.05 ÷ 1.10 = 4.55% of the bankroll, or 45.45. Quarter Kelly stakes 11.36 (1.14%) and keeps about 43.8% of the full-Kelly growth rate.',
+      },
+      {
+        h2: 'Why the estimate matters more than the formula',
+        body: 'Move the estimate by two points and the full-Kelly stake goes from 7.27 at 48% to 83.64 at 52%: 11.5 times apart. The formula is exact; the probability you feed it is not. If the lower end of your own error band falls below break-even, the bet may have no edge at all.',
+      },
+      {
+        h2: 'The margin reality check',
+        body: 'A bookmaker’s prices carry a margin, so the implied probabilities of a market add up to more than 100%. A bettor with no information advantage therefore has a win probability below break-even by construction, and for that bettor Kelly returns zero. Remove the margin from a market before trusting any probability estimate.',
+      },
+    ],
+    tableTitle: 'Risk by Kelly fraction',
+    tableCols: ['Kelly fraction', 'Chance of ever halving the bankroll', 'Share of full-Kelly growth'],
+    tableNote: 'Thorp’s continuous-time approximation, P = x^(2/k − 1): real, discrete betting deviates slightly. The growth share uses the small-edge approximation 2k − k².',
+    after: {
+      h2: 'Betting more than Kelly',
+      body: 'Staking twice the Kelly fraction brings expected growth back to about zero even when the edge is real; beyond that it is negative. Overbetting is punished harder than underbetting, which is why the calculator has no setting above full Kelly.',
+    },
+    faqTitle: 'Questions',
+    faq: [
+      {
+        q: 'What does it mean when the Kelly stake is zero?',
+        a: 'Your win probability is not above the break-even probability implied by the odds, so the bet has no positive expectation. The criterion does not suggest a smaller bet in that case; it suggests none.',
+      },
+      {
+        q: 'Why is quarter Kelly the default?',
+        a: 'Because the probability estimate is never exact. A quarter of the Kelly stake keeps a bit under half of the growth rate while cutting the chance of ever halving the bankroll from about 50% to under 1%, in the same approximation.',
+      },
+      {
+        q: 'Is the Kelly criterion a way to win at betting?',
+        a: 'No. It sizes a bet that already has an edge and does nothing to create one. Without a real edge the bankroll shrinks at any stake size; Kelly only says so explicitly by returning zero.',
+      },
+      {
+        q: 'Where does the win probability come from?',
+        a: 'From your own estimate, which is the weak point. One defensible starting point is the market itself with the margin removed; an estimate that differs from it needs a reason.',
+      },
+    ],
+    sources: 'Formulas: J. L. Kelly (1956). Growth and drawdown approximations: E. O. Thorp, “The Kelly Criterion in Blackjack, Sports Betting, and the Stock Market”.',
+  },
+  es: {
+    title: 'Calculadora del criterio de Kelly',
+    metaTitle: 'Calculadora del criterio de Kelly: cuánto apostar',
+    description: 'Calcula la apuesta según el criterio de Kelly a partir de la cuota, tu probabilidad y tu bankroll: Kelly fraccionado, margen de error de la estimación y riesgo de perder la mitad.',
+    lede: 'El criterio de Kelly indica la apuesta máxima que no resulta autodestructiva, suponiendo que tu estimación de probabilidad sea correcta. No es una forma de ganar: sin ventaja real, su respuesta es cero.',
+    format: 'Formato de cuota', decimal: 'Decimal', american: 'Americano (momio)', fractional: 'Fraccionario',
+    odds: 'Cuota', prob: 'Tu probabilidad de acierto, %',
+    probHint: '¿No tienes una estimación? Quita primero el margen de un mercado:', marginLink: 'calculadora de margen',
+    bankroll: 'Bankroll', fraction: 'Fracción de Kelly',
+    quarter: 'Cuarto de Kelly (0,25)', half: 'Medio Kelly (0,5)', full: 'Kelly completo (1)',
+    error: '¿Cuánto puede fallar tu estimación? Puntos',
+    errorHint: 'Prueba con 3 y verás aparecer el aviso.',
+    stake: 'Apuesta', stakeOf: 'del bankroll',
+    breakEven: 'Probabilidad de equilibrio', edge: 'Ventaja por unidad apostada',
+    range: 'Apuesta dentro de tu margen de error',
+    rangeHint: 'La misma fracción de Kelly, con la probabilidad desplazada hacia abajo y hacia arriba los puntos indicados.',
+    growth: 'Crecimiento esperado por apuesta', growthOf: 'del crecimiento del Kelly completo',
+    halving: 'Probabilidad de llegar a perder la mitad del bankroll',
+    halvingHint: 'Aproximación en tiempo continuo (Thorp): un orden de magnitud, no una promesa.',
+    noEdge: 'No hay ventaja con esta cuota: tu probabilidad no supera la de equilibrio. La respuesta de Kelly es no apostar.',
+    fragile: 'Dentro de tu propio margen de error, esta apuesta puede no tener ventaja. La respuesta de Kelly a «sin ventaja» es: no apostar.',
+    overbet: 'Si tu estimación es {e} puntos demasiado alta, esta apuesta reduce tu bankroll de media.',
+    exampleNote: 'El ejemplo precargado supone que sabes algo que el mercado no sabe: una ventaja de 2,4 puntos. La mayoría de quienes apuestan no la tiene; mira la comprobación del margen más abajo.',
+    disclaimer: 'La calculadora dimensiona una apuesta con tus propios supuestos; no es un pronóstico ni un consejo. Si la estimación de probabilidad falla, falla todo lo que se deriva de ella.',
+    blocks: [
+      {
+        h2: 'Cómo se calcula la apuesta de Kelly',
+        body: 'Fracción de Kelly completa: f* = (p × d − 1) ÷ (d − 1), donde p es tu probabilidad de acierto y d la cuota decimal. Si el resultado es positivo, es la parte del bankroll que se apuesta; si es cero o negativo, no hay ventaja y no se apuesta nada. El Kelly fraccionado multiplica esa parte por un factor menor que uno.',
+      },
+      {
+        h2: 'Ejemplo: cuota 2,10 con una estimación del 50 %',
+        body: 'Cuota decimal 2,10 (+110 en formato americano), probabilidad de acierto del 50 %, bankroll de 1000. La probabilidad de equilibrio es 1 ÷ 2,10 = 47,62 %, la ventaja es del 5,0 % por unidad apostada y el Kelly completo es 0,05 ÷ 1,10 = 4,55 % del bankroll, es decir, 45,45. Un cuarto de Kelly apuesta 11,36 (1,14 %) y conserva alrededor del 43,8 % del crecimiento del Kelly completo.',
+      },
+      {
+        h2: 'Por qué importa más la estimación que la fórmula',
+        body: 'Mueve la estimación dos puntos y la apuesta de Kelly completo pasa de 7,27 con un 48 % a 83,64 con un 52 %: 11,5 veces de diferencia. La fórmula es exacta; la probabilidad que le das, no. Si el extremo inferior de tu propio margen de error queda por debajo del equilibrio, puede que la apuesta no tenga ninguna ventaja.',
+      },
+      {
+        h2: 'La comprobación del margen',
+        body: 'Las cuotas de una casa de apuestas llevan un margen, así que las probabilidades implícitas de un mercado suman más del 100 %. Quien apuesta sin una ventaja de información tiene, por construcción, una probabilidad de acierto inferior a la de equilibrio, y para esa persona Kelly devuelve cero. Quita el margen de un mercado antes de fiarte de cualquier estimación.',
+      },
+    ],
+    tableTitle: 'Riesgo según la fracción de Kelly',
+    tableCols: ['Fracción de Kelly', 'Probabilidad de llegar a perder la mitad', 'Parte del crecimiento del Kelly completo'],
+    tableNote: 'Aproximación en tiempo continuo de Thorp, P = x^(2/k − 1): las apuestas reales, discretas, se desvían ligeramente. La parte del crecimiento usa la aproximación para ventajas pequeñas, 2k − k².',
+    after: {
+      h2: 'Apostar más que Kelly',
+      body: 'Apostar el doble de la fracción de Kelly deja el crecimiento esperado en torno a cero aunque la ventaja sea real; por encima, es negativo. Apostar de más se castiga con más dureza que apostar de menos, y por eso la calculadora no tiene ningún ajuste por encima del Kelly completo.',
+    },
+    faqTitle: 'Preguntas frecuentes',
+    faq: [
+      {
+        q: '¿Qué significa que la apuesta de Kelly sea cero?',
+        a: 'Que tu probabilidad de acierto no supera la probabilidad de equilibrio que marca la cuota, así que la apuesta no tiene esperanza positiva. En ese caso el criterio no propone una apuesta más pequeña: propone no apostar.',
+      },
+      {
+        q: '¿Por qué el valor por defecto es un cuarto de Kelly?',
+        a: 'Porque la estimación de probabilidad nunca es exacta. Un cuarto de la apuesta de Kelly conserva algo menos de la mitad del crecimiento y reduce la probabilidad de llegar a perder la mitad del bankroll de cerca del 50 % a menos del 1 %, dentro de la misma aproximación.',
+      },
+      {
+        q: '¿El criterio de Kelly sirve para ganar apostando?',
+        a: 'No. Dimensiona una apuesta que ya tiene ventaja y no hace nada por crearla. Sin ventaja real, el bankroll se reduce con cualquier tamaño de apuesta; Kelly solo lo dice de forma explícita al devolver cero.',
+      },
+      {
+        q: '¿De dónde sale la probabilidad de acierto?',
+        a: 'De tu propia estimación, que es el punto débil. Un punto de partida defendible es el propio mercado sin el margen; una estimación que se aparte de él necesita una razón.',
+      },
+    ],
+    sources: 'Fórmulas: J. L. Kelly (1956). Aproximaciones de crecimiento y de pérdida de bankroll: E. O. Thorp, «The Kelly Criterion in Blackjack, Sports Betting, and the Stock Market».',
+  },
+};
+
+const copyLang = (lang in COPY ? lang : 'en') as CopyLang;
+const c = COPY[copyLang];
+const pageUrl = new URL(path(lang, 'tools', 'kelly-calculator'), Astro.site);
+
+// Таблица считается теми же функциями, что и живой расчёт: число в тексте,
+// набранное руками, разошлось бы с калькулятором при первой правке формулы.
+const numberLocale = copyLang === 'es' ? 'es-ES' : 'en-US';
+const percent = (x: number) =>
+  `${new Intl.NumberFormat(numberLocale, { maximumFractionDigits: 2 }).format(x)}${copyLang === 'es' ? ' %' : '%'}`;
+const tableRows = ([[c.full, 1], [c.half, 0.5], [c.quarter, 0.25]] as [string, number][]).map(([label, k]) => ({
+  label,
+  halving: percent(drawdown(0.5, k) * 100),
+  share: percent((2 * k - k * k) * 100),
+}));
+
+const schema = [
+  {
+    '@type': 'SoftwareApplication' as const,
+    name: c.title,
+    description: c.description,
+    url: pageUrl.toString(),
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Web',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+    inLanguage: HTML_LANG[lang],
+  },
+  // Три уровня, и средний — указатель: та же цепочка стоит над <h1>.
+  breadcrumbs([
+    { name: t.nav.home, url: new URL(path(lang), Astro.site).toString() },
+    { name: TOOLS_INDEX_TITLE[lang], url: new URL(path(lang, 'tools'), Astro.site).toString() },
+    { name: c.title, url: pageUrl.toString() },
+  ]),
+];
+---
+
+<BaseLayout lang={lang} title={c.metaTitle ?? c.title} description={c.description} currentPath="tools/kelly-calculator" schema={schema}>
+  <header class="page-head">
+    <div class="container">
+      <nav class="breadcrumb" aria-label={t.nav.breadcrumb}>
+        <a href={path(lang)}>{t.nav.home}</a>
+        <span class="sep">/</span>
+        <a href={path(lang, 'tools')}>{TOOLS_INDEX_TITLE[lang]}</a>
+      </nav>
+      <h1>{c.title}</h1>
+      <p class="lede">{c.lede}</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="calc" id="kelly-calc">
+        {/* Значения по умолчанию — рабочий пример из текста ниже и проверочный
+            вектор гейта: 2.10, 50 %, банкролл 1000, четверть Келли, ошибка 2 п.
+            Меняя их, поменяйте пример в копии и scripts/verify-kelly.mjs. */}
+        <form class="calc-form" autocomplete="off">
+          <div class="calc-field">
+            <label for="kc-format">{c.format}</label>
+            <select id="kc-format">
+              <option value="decimal" selected>{c.decimal}</option>
+              <option value="american">{c.american}</option>
+              <option value="fractional">{c.fractional}</option>
+            </select>
+          </div>
+          {/* type="text": в числовое поле не ввести ни «11/10», ни «+110»,
+              ни десятичную запятую. */}
+          <div class="calc-field">
+            <label for="kc-odds">{c.odds}</label>
+            <input id="kc-odds" type="text" value="2.10" inputmode="decimal" />
+          </div>
+          <div class="calc-field">
+            <label for="kc-prob">{c.prob}</label>
+            <input id="kc-prob" type="text" value="50" inputmode="decimal" />
+            <small>{c.probHint} <a href={path(lang, 'tools', 'margin-calculator')}>{c.marginLink}</a></small>
+          </div>
+          <div class="calc-field">
+            <label for="kc-bankroll">{c.bankroll}</label>
+            <input id="kc-bankroll" type="text" value="1000" inputmode="decimal" />
+          </div>
+          {/* Выше полного Келли настройки нет намеренно: ставка сверх него
+              снижает ожидаемый рост даже при настоящем преимуществе. */}
+          <div class="calc-field">
+            <label for="kc-fraction">{c.fraction}</label>
+            <select id="kc-fraction">
+              <option value="0.25" selected>{c.quarter}</option>
+              <option value="0.5">{c.half}</option>
+              <option value="1">{c.full}</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="kc-error">{c.error}</label>
+            <input id="kc-error" type="text" value="2" inputmode="decimal" />
+            <small>{c.errorHint}</small>
+          </div>
+        </form>
+
+        <div class="calc-results" aria-live="polite">
+          <div class="calc-row calc-row--accent">
+            <span class="calc-label">{c.stake}</span>
+            <span class="calc-value" id="kc-stake">—</span>
+            <small id="kc-stake-share" data-suffix={c.stakeOf}></small>
+          </div>
+          <p
+            class="calc-note calc-note--warn"
+            id="kc-warn"
+            data-no-edge={c.noEdge}
+            data-fragile={c.fragile}
+            data-overbet={c.overbet}
+            hidden
+          ></p>
+          <div class="calc-row">
+            <span class="calc-label">{c.breakEven}</span>
+            <span class="calc-value" id="kc-breakeven">—</span>
+          </div>
+          <div class="calc-row">
+            <span class="calc-label">{c.edge}</span>
+            <span class="calc-value" id="kc-edge">—</span>
+          </div>
+          <div class="calc-row">
+            <span class="calc-label">{c.range}</span>
+            <span class="calc-value" id="kc-range">—</span>
+            <small>{c.rangeHint}</small>
+          </div>
+          <div class="calc-row">
+            <span class="calc-label">{c.growth}</span>
+            <span class="calc-value" id="kc-growth">—</span>
+            <small id="kc-growth-share" data-suffix={c.growthOf}></small>
+          </div>
+          <div class="calc-row">
+            <span class="calc-label">{c.halving}</span>
+            <span class="calc-value" id="kc-halving">—</span>
+            <small>{c.halvingHint}</small>
+          </div>
+          <p class="calc-note">{c.exampleNote}</p>
+        </div>
+      </div>
+
+      <p class="notice">{c.disclaimer}</p>
+
+      <div class="prose">
+        {c.blocks.map((block) => (
+          <>
+            <h2>{block.h2}</h2>
+            <p>{block.body}</p>
+          </>
+        ))}
+        <p><a href={path(lang, 'tools', 'margin-calculator')}>{c.marginLink} →</a></p>
+        <h2>{c.tableTitle}</h2>
+        <table>
+          <thead>
+            <tr>{c.tableCols.map((col) => <th>{col}</th>)}</tr>
+          </thead>
+          <tbody>
+            {tableRows.map((row) => (
+              <tr>
+                <td>{row.label}</td>
+                <td>{row.halving}</td>
+                <td>{row.share}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p>{c.tableNote}</p>
+        <h2>{c.after.h2}</h2>
+        <p>{c.after.body}</p>
+        <h2>{c.faqTitle}</h2>
+        {c.faq.map((item) => (
+          <>
+            <h3>{item.q}</h3>
+            <p>{item.a}</p>
+          </>
+        ))}
+        <p>{c.sources}</p>
+      </div>
+
+      <ResponsibleGaming lang={lang} />
+    </div>
+  </section>
+
+  <RelatedTools lang={lang} current="kelly-calculator" />
+</BaseLayout>
+
+<script>
+  // Формулы — в src/lib/kelly.ts: ими же считается таблица в тексте и их же
+  // проверяет scripts/verify-kelly.mjs. Перевод форматов — из src/lib/odds.ts,
+  // общий с конвертером и калькулятором маржи.
+  import { fromAmerican, fromFractional } from '../../../lib/odds';
+  import { breakEven, edge, fullKelly, growth, growthShare, drawdown, band, growthIfOverestimated } from '../../../lib/kelly';
+
+  // Больше десяти пунктов ошибки — уже не «погрешность оценки», а её
+  // отсутствие; поле ограничено, чтобы диапазон не терял смысл.
+  const MAX_ERROR_POINTS = 10;
+
+  const el = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+  const format = el<HTMLSelectElement>('kc-format');
+  const odds = el<HTMLInputElement>('kc-odds');
+  const prob = el<HTMLInputElement>('kc-prob');
+  const bankroll = el<HTMLInputElement>('kc-bankroll');
+  const fraction = el<HTMLSelectElement>('kc-fraction');
+  const error = el<HTMLInputElement>('kc-error');
+  const warn = el('kc-warn');
+
+  // Результат печатается по локали страницы: «11.36» испанский читатель
+  // прочитает верно, а «1.136» — как тысячу сто тридцать шесть.
+  const nf = (x: number, n: number) =>
+    new Intl.NumberFormat(document.documentElement.lang, { minimumFractionDigits: n, maximumFractionDigits: n }).format(x);
+  const num = (raw: string) => Number(raw.replace(/\s+/g, '').replace(',', '.'));
+
+  // Формат задаёт селект, по виду значения он не угадывается: десятичный
+  // аутсайдер 101 иначе прочитался бы как американские +101.
+  function parseOdds(raw: string): number | null {
+    if (format.value === 'american') return fromAmerican(raw);
+    if (format.value === 'fractional') return fromFractional(raw);
+    return num(raw);
+  }
+
+  function setWarn(text: string | null) {
+    warn.hidden = text === null;
+    warn.textContent = text ?? '';
+  }
+
+  function blank() {
+    for (const id of ['kc-stake', 'kc-breakeven', 'kc-edge', 'kc-range', 'kc-growth', 'kc-halving']) el(id).textContent = '—';
+    el('kc-stake-share').textContent = el('kc-growth-share').textContent = '';
+    setWarn(null);
+  }
+
+  function recalc() {
+    const d = parseOdds(odds.value);
+    const p = num(prob.value) / 100;
+    const B = num(bankroll.value);
+    const k = Number(fraction.value);
+    const points = num(error.value);
+    if (
+      d === null || !Number.isFinite(d) || !(d > 1.001) ||
+      !Number.isFinite(p) || !(p > 0) || !(p < 1) ||
+      !Number.isFinite(B) || !(B > 0) ||
+      !Number.isFinite(points) || points < 0
+    ) {
+      blank();
+      return;
+    }
+    const eps = Math.min(points, MAX_ERROR_POINTS) / 100;
+    const f = fullKelly(p, d);
+
+    el('kc-breakeven').textContent = `${nf(breakEven(d) * 100, 2)} %`;
+    el('kc-edge').textContent = `${nf(edge(p, d) * 100, 2)} %`;
+
+    // Преимущества нет: единственный честный ответ — ноль. Рост и просадку
+    // для ставки, которой нет, не показываем.
+    if (!(f > 0)) {
+      el('kc-stake').textContent = nf(0, 2);
+      el('kc-stake-share').textContent = '';
+      el('kc-range').textContent = nf(0, 2);
+      el('kc-growth').textContent = el('kc-halving').textContent = '—';
+      el('kc-growth-share').textContent = '';
+      setWarn(warn.dataset.noEdge ?? '');
+      return;
+    }
+
+    const range = band(p, d, eps);
+    el('kc-range').textContent = `${nf(k * range.low * B, 2)} – ${nf(k * range.high * B, 2)}`;
+    el('kc-growth').textContent = `${nf(growth(p, d, k * f) * 100, 4)} %`;
+    el('kc-growth-share').textContent = `${nf(growthShare(p, d, k) * 100, 1)} % ${el('kc-growth-share').dataset.suffix ?? ''}`;
+    el('kc-halving').textContent = `${nf(drawdown(0.5, k) * 100, 2)} %`;
+
+    // Нижний край собственной погрешности ниже безубыточности: в главной
+    // строке положительную ставку не показываем — диапазон ниже начинается
+    // с нуля и говорит то же самое числом.
+    if (range.crossesBreakEven) {
+      el('kc-stake').textContent = '—';
+      el('kc-stake-share').textContent = '';
+      // Рост считается для рекомендованной ставки; раз её нет, нет и роста.
+      el('kc-growth').textContent = '—';
+      el('kc-growth-share').textContent = '';
+      setWarn(warn.dataset.fragile ?? '');
+      return;
+    }
+
+    el('kc-stake').textContent = nf(k * f * B, 2);
+    el('kc-stake-share').textContent = `${nf(k * f * 100, 2)} % ${el('kc-stake-share').dataset.suffix ?? ''}`;
+    setWarn(
+      growthIfOverestimated(p, d, k, eps) < 0
+        ? (warn.dataset.overbet ?? '').replace('{e}', nf(eps * 100, eps * 100 % 1 === 0 ? 0 : 1))
+        : null,
+    );
+  }
+
+  format.addEventListener('change', () => {
+    odds.setAttribute('inputmode', format.value === 'decimal' ? 'decimal' : 'text');
+    recalc();
+  });
+  fraction.addEventListener('change', recalc);
+  [odds, prob, bankroll, error].forEach((input) => input.addEventListener('input', recalc));
+  recalc();
+</script>

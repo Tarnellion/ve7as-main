@@ -76,6 +76,9 @@ jobs:
       - name: Verify tool data
         run: node --experimental-strip-types scripts/verify-blackjack-data.mjs
 
+      - name: Verify Kelly formulas
+        run: node --experimental-strip-types scripts/verify-kelly.mjs
+
       - name: Build Astro
         run: npm run build
 

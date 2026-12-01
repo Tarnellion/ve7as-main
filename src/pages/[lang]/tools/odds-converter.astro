@@ -31,6 +31,7 @@ type Copy = {
   decimal: string; american: string; fractional: string; implied: string;
   impliedHint: string; fractionalHint: string;
   marginNote: string; marginLink: string;
+  stake: string; profit: string; payout: string; payoutHint: string;
   disclaimer: string;
   // Справочный блок под калькулятором. Необязателен: заполнен только для
   // индексируемых локалей, остальные рендерят страницу без него.
@@ -49,18 +50,22 @@ const COPY: Record<Language, Copy> = {
     fractionalHint: 'Например, 5/2. Ближайшая привычная дробь.',
     marginNote: 'Сумма подразумеваемых вероятностей всех исходов больше 100 % — разница и есть маржа букмекера.',
     marginLink: 'Посчитать маржу линии',
+    stake: 'Сумма ставки', profit: 'Чистый выигрыш', payout: 'Выплата при выигрыше',
+    payoutHint: 'Ставка × десятичный коэффициент — только если ставка сыграет. Это не ожидаемый результат.',
     disclaimer: 'Конвертер меняет форму записи, а не суть: коэффициент в любом формате содержит комиссию букмекера. Проверяйте расчёты самостоятельно.',
   },
   en: {
-    title: 'Odds converter',
-    metaTitle: 'Odds converter: American, decimal, fractional odds',
-    description: 'Convert American (moneyline), decimal and fractional odds in any direction and see the implied probability: +150 = 2.50 = 6/4 = 40%. Free, no ads, no sign-up.',
-    lede: 'Edit any field — the rest recalculate. The implied probability includes the bookmaker’s margin.',
+    title: 'Odds converter and payout calculator',
+    metaTitle: 'Odds calculator & converter: American, decimal, fractional',
+    description: 'Convert American (moneyline), decimal and fractional odds, see the implied probability and what a stake pays: +150 = 2.50 = 6/4 = 40%. Free, no ads, no sign-up.',
+    lede: 'Edit any field — the rest recalculate. The implied probability includes the bookmaker’s margin. Add a stake to see what the bet pays if it wins.',
     decimal: 'Decimal', american: 'American (moneyline)', fractional: 'Fractional (UK)', implied: 'Implied probability, %',
     impliedHint: '1 / decimal odds. This is the price the bookmaker set, not the "true" probability.',
     fractionalHint: 'For example, 5/2. Nearest conventional fraction.',
     marginNote: 'The implied probabilities of all outcomes sum to more than 100% — the difference is the bookmaker’s margin.',
     marginLink: 'Calculate the margin of a line',
+    stake: 'Stake', profit: 'Profit if it wins', payout: 'Total payout if it wins',
+    payoutHint: 'Stake × decimal odds, paid only if the bet wins. This is not an expected result.',
     disclaimer: 'The converter changes the notation, not the substance: odds in any format contain the bookmaker’s commission. Verify calculations yourself.',
     tableTitle: 'Odds conversion table',
     tableCols: ['Decimal', 'American', 'Fractional', 'Implied probability'],
@@ -76,6 +81,10 @@ const COPY: Record<Language, Copy> = {
       {
         q: 'How do I convert American odds to decimal?',
         a: 'For plus odds divide by 100 and add 1: +150 is 2.50. For minus odds divide 100 by the number and add 1: −110 is 1.909.',
+      },
+      {
+        q: 'How much does a $100 bet pay at +150?',
+        a: 'A winning $100 bet at +150 returns $150 in profit plus the $100 stake: $250 in total. At −110 the same stake returns $90.91 in profit, $190.91 in total.',
       },
       {
         q: 'What does +150 mean?',
@@ -94,13 +103,15 @@ const COPY: Record<Language, Copy> = {
   es: {
     title: 'Calculadora de momios y conversor de cuotas',
     metaTitle: 'Calculadora de momios y conversor de cuotas de apuestas',
-    description: 'Calculadora de momios: convierte momios americanos a decimales y fraccionarios (cuotas) y muestra la probabilidad implícita: +150 = 2,50 = 6/4 = 40 %. Gratis, sin registro.',
-    lede: 'Edita cualquier campo y los demás se recalculan. La probabilidad implícita incluye el margen de la casa de apuestas.',
+    description: 'Calculadora de momios: convierte momios americanos a decimales y fraccionarios (cuotas), calcula cuánto paga tu apuesta y muestra la probabilidad implícita. Gratis, sin registro.',
+    lede: 'Edita cualquier campo y los demás se recalculan. La probabilidad implícita incluye el margen de la casa de apuestas. Añade el importe de la apuesta para ver cuánto paga si aciertas.',
     decimal: 'Decimal', american: 'Americano (momio)', fractional: 'Fraccionario (Reino Unido)', implied: 'Probabilidad implícita, %',
     impliedHint: '1 / cuota decimal. Es el precio fijado por la casa, no la probabilidad «real».',
     fractionalHint: 'Por ejemplo, 5/2. La fracción convencional más cercana.',
     marginNote: 'Las probabilidades implícitas de todos los resultados suman más del 100 %: la diferencia es el margen.',
     marginLink: 'Calcular el margen de un mercado',
+    stake: 'Importe de la apuesta', profit: 'Ganancia si aciertas', payout: 'Pago total si aciertas',
+    payoutHint: 'Apuesta × cuota decimal, solo si la apuesta resulta ganadora. No es un resultado esperado.',
     disclaimer: 'El conversor cambia la notación, no el fondo: la cuota en cualquier formato contiene la comisión de la casa. Verifica los cálculos.',
     tableTitle: 'Tabla de conversión de cuotas',
     tableCols: ['Decimal', 'Americano (momio)', 'Fraccionario', 'Probabilidad implícita'],
@@ -116,6 +127,10 @@ const COPY: Record<Language, Copy> = {
       {
         q: '¿Cómo se convierte una cuota americana (momio) a decimal?',
         a: 'Si es positiva, divide entre 100 y suma 1: +150 es 2,50. Si es negativa, divide 100 entre el número y suma 1: −110 es 1,909.',
+      },
+      {
+        q: '¿Cuánto paga una apuesta de 100 con momio +150?',
+        a: 'Si aciertas, 150 de ganancia más los 100 apostados: 250 en total. Con −110, la misma apuesta deja 90,91 de ganancia y 190,91 en total.',
       },
       {
         q: '¿Qué significa un momio de +150?',
@@ -140,6 +155,8 @@ const COPY: Record<Language, Copy> = {
     fractionalHint: 'Por exemplo, 5/2. A fração convencional mais próxima.',
     marginNote: 'As probabilidades implícitas de todos os resultados somam mais de 100 % — a diferença é a margem.',
     marginLink: 'Calcular a margem de uma linha',
+    stake: 'Valor da aposta', profit: 'Lucro se ganhar', payout: 'Pagamento total se ganhar',
+    payoutHint: 'Aposta × odd decimal, apenas se a aposta ganhar. Não é um resultado esperado.',
     disclaimer: 'O conversor muda a notação, não a substância: a odd em qualquer formato contém a comissão da casa. Verifique os cálculos.',
   },
   de: {
@@ -151,6 +168,8 @@ const COPY: Record<Language, Copy> = {
     fractionalHint: 'Zum Beispiel 5/2. Nächstliegender üblicher Bruch.',
     marginNote: 'Die impliziten Wahrscheinlichkeiten aller Ausgänge summieren sich auf über 100 % — die Differenz ist die Marge.',
     marginLink: 'Marge einer Linie berechnen',
+    stake: 'Einsatz', profit: 'Gewinn bei Erfolg', payout: 'Auszahlung bei Erfolg',
+    payoutHint: 'Einsatz × Dezimalquote, nur wenn die Wette gewinnt. Kein erwartetes Ergebnis.',
     disclaimer: 'Der Rechner ändert die Schreibweise, nicht die Substanz: Quoten enthalten in jedem Format die Kommission des Buchmachers. Prüfen Sie die Rechnung selbst.',
   },
   fr: {
@@ -162,6 +181,8 @@ const COPY: Record<Language, Copy> = {
     fractionalHint: 'Par exemple, 5/2. Fraction usuelle la plus proche.',
     marginNote: 'Les probabilités implicites de tous les résultats dépassent 100 % au total — la différence est la marge.',
     marginLink: 'Calculer la marge d’une ligne',
+    stake: 'Mise', profit: 'Gain net si le pari passe', payout: 'Paiement total si le pari passe',
+    payoutHint: 'Mise × cote décimale, seulement si le pari est gagnant. Ce n’est pas un résultat attendu.',
     disclaimer: 'Le convertisseur change la notation, pas le fond : une cote contient la commission du bookmaker dans tous les formats. Vérifiez les calculs vous-même.',
   },
   br: {
@@ -173,6 +194,8 @@ const COPY: Record<Language, Copy> = {
     fractionalHint: 'Por exemplo, 5/2. A fração convencional mais próxima.',
     marginNote: 'As probabilidades implícitas de todos os resultados somam mais de 100 % — a diferença é a margem.',
     marginLink: 'Calcular a margem de uma linha',
+    stake: 'Valor da aposta', profit: 'Lucro se ganhar', payout: 'Pagamento total se ganhar',
+    payoutHint: 'Aposta × odd decimal, apenas se a aposta ganhar. Não é um resultado esperado.',
     disclaimer: 'O conversor muda a notação, não a substância: a odd em qualquer formato contém a comissão da casa. Confira os cálculos.',
   },
 };
@@ -254,6 +277,11 @@ const schema = [
             <input id="oc-fractional" type="text" value="6/4" />
             <small>{c.fractionalHint}</small>
           </div>
+          {/* type="text": сумму вводят и с запятой, а числовое поле её не примет. */}
+          <div class="calc-field">
+            <label for="oc-stake">{c.stake}</label>
+            <input id="oc-stake" type="text" value="100" inputmode="decimal" />
+          </div>
         </form>
 
         <div class="calc-results" aria-live="polite">
@@ -261,6 +289,15 @@ const schema = [
             <span class="calc-label">{c.implied}</span>
             <span class="calc-value" id="oc-implied">—</span>
             <small>{c.impliedHint}</small>
+          </div>
+          <div class="calc-row">
+            <span class="calc-label">{c.profit}</span>
+            <span class="calc-value" id="oc-profit">—</span>
+          </div>
+          <div class="calc-row">
+            <span class="calc-label">{c.payout}</span>
+            <span class="calc-value" id="oc-payout">—</span>
+            <small>{c.payoutHint}</small>
           </div>
           <p class="calc-note">{c.marginNote}</p>
           <p class="calc-article-link">
@@ -312,14 +349,33 @@ const schema = [
   const ame = document.getElementById('oc-american') as HTMLInputElement;
   const fra = document.getElementById('oc-fractional') as HTMLInputElement;
   const imp = document.getElementById('oc-implied')!;
+  const stk = document.getElementById('oc-stake') as HTMLInputElement;
+  const pro = document.getElementById('oc-profit')!;
+  const pay = document.getElementById('oc-payout')!;
+  // Текущая цена в десятичном виде: поле ставки пересчитывает выплату по ней,
+  // не трогая три поля форматов.
+  let current = 2.5;
   // Только для текста результата: на испанской странице нужна десятичная
   // запятая. Значения полей ниже остаются с точкой — <input type="number">
   // запятую не принимает.
   const nf = (x: number, n: number) =>
     new Intl.NumberFormat(document.documentElement.lang, { minimumFractionDigits: n, maximumFractionDigits: n }).format(x);
 
+  // Выплата — это «если сыграет», а не ожидание: поэтому она стоит под
+  // подразумеваемой вероятностью и подписана условием, а не обещанием.
+  function renderPayout() {
+    const stake = Number(stk.value.replace(/\s+/g, '').replace(',', '.'));
+    if (!(stake > 0) || !Number.isFinite(stake) || !(current > 1.001)) {
+      pro.textContent = pay.textContent = '—';
+      return;
+    }
+    pro.textContent = nf(stake * (current - 1), 2);
+    pay.textContent = nf(stake * current, 2);
+  }
+
   function render(d: number, skip: HTMLElement) {
-    if (!(d > 1.001) || !Number.isFinite(d)) { imp.textContent = '—'; return; }
+    if (!(d > 1.001) || !Number.isFinite(d)) { imp.textContent = pro.textContent = pay.textContent = '—'; return; }
+    current = d;
     if (skip !== dec) dec.value = String(Math.round(d * 1000) / 1000);
     if (skip !== ame) {
       const a = toAmerican(d);
@@ -327,10 +383,12 @@ const schema = [
     }
     if (skip !== fra) fra.value = toFraction(d - 1);
     imp.textContent = `${nf(100 / d, 2)} %`;
+    renderPayout();
   }
 
   dec.addEventListener('input', () => render(Number(dec.value), dec));
   ame.addEventListener('input', () => { const d = fromAmerican(ame.value); if (d) render(d, ame); });
   fra.addEventListener('input', () => { const d = fromFractional(fra.value); if (d) render(d, fra); });
+  stk.addEventListener('input', renderPayout);
   render(2.5, document.body);
 </script>

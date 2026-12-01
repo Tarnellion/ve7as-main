@@ -15,6 +15,18 @@ import AiNotice from '../../../components/AiNotice.astro';
  * из этой карты после текста рендерится плашка с приглашением посчитать.
  */
 const RELATED_TOOL: Record<string, { segments: string[]; label: Record<Language, string> }> = {
+  'bankroll-management': {
+    segments: ['tools', 'kelly-calculator'],
+    label: {
+      ru: 'Посчитайте размер ставки: калькулятор Келли',
+      en: 'Size the stake: Kelly calculator',
+      es: 'Calcula el tamaño de la apuesta: calculadora de Kelly',
+      pt: 'Calcule o tamanho da aposta: calculadora de Kelly',
+      de: 'Einsatz berechnen: Kelly-Rechner',
+      fr: 'Calculez la mise : calculateur de Kelly',
+      br: 'Calcule o tamanho da aposta: calculadora de Kelly',
+    },
+  },
   'football-betting-basics': {
     segments: ['tools', 'odds-converter'],
     label: {
