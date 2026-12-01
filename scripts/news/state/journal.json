@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T17:02:37.082Z",
+  "updatedAt": "2026-12-01T23:59:35.194Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2032,6 +2032,32 @@
       "vectors": [
         "IOnQ0Sr5Ejw/DzgIX8HCMkPi4sYq+/snOU/e7CuL0fEEvx8YnwNH9+M4K1soCuYkxezHP+A+Mcuu6qAJXwUbKlZKHSOxDMFr+dU0EzT4GvHK0+ZYrzwOyyzhLVXewcnZoicY0GzQRa7vGgjPZM7h9C0cjtHV4hPQIO6V8twMDi1x4hMuMCFIPcnw49PuOOwgTChdAD/RJaksL0X0osQ7ItnhvePO2io56N3BB8tK7DcFB2Av59rZzcn+xP8u6Nsdp57nM8MxKiUbz1IUF9u7SgIXLrmpCPUBASfyMT70GqfSMi/OvynV38ijpe4ZAhbt08MR0XDYy/EGSS/Fzs3ZEE1L4BML3EYsRQLhy9Da9j5F8tLP/VaK3RUwDChMxuhX0Nzh0xHJPUTvYfkfJNMoE739LB8UDSwk79wDT9AW2LHFvgqvASTo1CIdLMbtQoUEBSelwRAgxzvqvO3B0QZOgQwlCEvN4jQtqP0nXz5g6CQwrBgT2Q4F6N8+s7QiQCEg",
         "K93GsTb6LkpAGTYWY8HLJVrb5cEs3QElWkjK8TCUzvcMwB0dnPE5AtgnJVc7Acwvud+/SdwpIc+296UUYwMHEVorGR+vAcVV7dMtLyEBD/rC2OhasSsyzDLmH07RzsPTxCkV0WLIMZ3bFP/qZcXz/zMPmdLS6CXuH+2u2dgGCSRd8RJBMQg/MNb329fYO+khNTZb807nI8UgIETpwtwyL87wt9/J7iVG4uDZC9JM4Dv4MFQk4tXZubv3twYd4NkXtp/gRcg1GR8r3E0EG/XGQe8MHd+vDvYODRTxFTv2I7XWQku84yvc4cewv+Ua/hLcvssS1F/E4fsNTRDKxeHPIEsw2RQO6jstPgbSy9fjAjNI9ebIBk6Z5BocCB86vu1PzO/I2x/MTynsTP/3QOMoFML6Jh4RDTAW7PILVeQj3MDf2gKvDRjz2xUYF8HiQ4PyBwKozQkZzTTxzN7E7gxJgRER/DG55S08ug4fYDxK1xs8sBAN6BD+7eg21dYoQCAt"
+      ]
+    },
+    {
+      "id": "f9658598fb3b",
+      "publishedAt": "2026-12-01T23:59:35.194Z",
+      "title": "BC.Game Adds Mia Malkova as Global Brand Ambassador",
+      "lang": "en",
+      "voices": 2,
+      "groups": [
+        "gamblingnews",
+        "focusgn"
+      ],
+      "sources": [
+        {
+          "source": "gamblingnews",
+          "url": "https://www.gamblingnews.com/news/bc-game-adds-mia-malkova-as-global-brand-ambassador"
+        },
+        {
+          "source": "focusgn",
+          "url": "https://focusgn.com/bc-game-mia-malkova-ambassador"
+        }
+      ],
+      "centroid": "Ej7Vu1LJWEoM+jH5M7bhKjvXuLwhEfEcUija2xa37dIljiw4s8kryt8XKyZLDSdhzxjVOSQmNr2svrftQCTsClE3Ukis9dpO9MEQTP3DJuK32No4u1wjvlT6VjjO4o/Y2CUfv0vJIaTs+STbEOgDNTISo9D85xfoauS/+MvDQD1HCyIYEz4TR7buztn2UdhJPjF//EUHLev7EDLKyskmPq+6sPLj0ltd9eTKMq4p7zLhQzgK1d7Avb/Wvhjz2+0Rx6PhYdolHDLz30ULOw+cetfjFrW1F+bfD0DbFz31LpDjJRgB5jHutam719YiDlL+nN8qyzPXyycBM+zY1KbJPTIb0BVRz14ILBvR9MvDohk06MnO9E3B8hkTDDpD89ZA1s+6xwXeH0gAMMf+7vNnIbklGEUMCUcrrcAzTfcXzNXh2fv3JjPS3C0UEMLKGZbgBC7UtwMioSzz1gO1xSFWmzoy9Sm0+DhPu9U3MAkD9RBU3Q5U5/sAwOUX3chPQ1EZ",
+      "vectors": [
+        "DS/UsFC7UDwG/jQIJLjbJUfhsLgUEvMaTzfU5xG46sAliig+vMkwvNIPJBBA+zZ1zxTbNScePbmfu7D8PiLhAkonUznF8M5N9Lv+SvvEFua14Nw5xGgivUvzSzzL74Pa5RAUvEzCN7Lh9yPfB/QHRTgPptEH2BbxauzICNXDOjNUJh4UByz1S7UA4NvtO909PSZ//EAHKvPoEirG2MQmPb2wpgD65Fti9NfPI78t+DnUTy8az+TNysHYqRjz4e0Oy6ncZNwWFC/45T0NOxSRbdjMJae4OObpET7LCj39MJDbGSoE6zX8vK+61vQxAlgDptcn3C/QyBP9MunszrrXM0QV2RNV0GAPNSzJ+MzEmx0757vhAVS7/xsWCzhI79NPzdCszP/aIkfyL8UG8u1jJbglGEMFE0Iso7g3U/0d1dTe0fr1Hi/V3jgXCbvNH57WBS3jtf8lry0Ayw+6zCdUlzko9Ruv+iNXwtM0NAQF7QdW2wNN8Pr90ukS3NBRQEwX",
+        "F0jYy0/ZW1IR9ivqPrnoKyzPxcQqD/AcTxbi0hm68Ocimi4urs0k2+0dLzlRHhdH0hvSOR4rLMS9xsPgPyP4EFNETFOZ+udL9MohSQDGNOC+09o0uEoiw1cAXDHV1qHYzjgpxkXUCpv4+yPZF97/IyoUp9Lw9hfgZN266MTGQUM28SQaHkwvPrzewNn/YtZQOzl3/EYGLeQNDjfRwNElO6bIwOfPw1ZR9vPJPaMj5yjwND773dq3tsHX1xfz1+8Tx6TpWNkyIjHv3EkINgmsf9n7Bci39ejYDD7sIjjuKZbtLgX+4yrisqnA27sRGUf5meoqvjPf0TgFMfHG3Ji+Qx0eyhZI0VcBIArb8c7GsBQp6du96EHL5xUODTc5+Nwt4tLNxgvjG0QNL8z36/llGr4iGEMS/kgpvMstQvMPx9rl4vz5KjTR3SAQFc3LEZTrAyzJvgYdmijo4/a0wxpTpTc49jS/90hDuNo3Kg4C/BhN4BdW4PwCs+Ma4MVIQlAZ"
       ]
     }
   ]
