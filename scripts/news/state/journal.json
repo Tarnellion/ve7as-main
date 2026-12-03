@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T23:59:35.194Z",
+  "updatedAt": "2026-12-03T05:08:12.507Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2058,6 +2058,38 @@
       "vectors": [
         "DS/UsFC7UDwG/jQIJLjbJUfhsLgUEvMaTzfU5xG46sAliig+vMkwvNIPJBBA+zZ1zxTbNScePbmfu7D8PiLhAkonUznF8M5N9Lv+SvvEFua14Nw5xGgivUvzSzzL74Pa5RAUvEzCN7Lh9yPfB/QHRTgPptEH2BbxauzICNXDOjNUJh4UByz1S7UA4NvtO909PSZ//EAHKvPoEirG2MQmPb2wpgD65Fti9NfPI78t+DnUTy8az+TNysHYqRjz4e0Oy6ncZNwWFC/45T0NOxSRbdjMJae4OObpET7LCj39MJDbGSoE6zX8vK+61vQxAlgDptcn3C/QyBP9MunszrrXM0QV2RNV0GAPNSzJ+MzEmx0757vhAVS7/xsWCzhI79NPzdCszP/aIkfyL8UG8u1jJbglGEMFE0Iso7g3U/0d1dTe0fr1Hi/V3jgXCbvNH57WBS3jtf8lry0Ayw+6zCdUlzko9Ruv+iNXwtM0NAQF7QdW2wNN8Pr90ukS3NBRQEwX",
         "F0jYy0/ZW1IR9ivqPrnoKyzPxcQqD/AcTxbi0hm68Ocimi4urs0k2+0dLzlRHhdH0hvSOR4rLMS9xsPgPyP4EFNETFOZ+udL9MohSQDGNOC+09o0uEoiw1cAXDHV1qHYzjgpxkXUCpv4+yPZF97/IyoUp9Lw9hfgZN266MTGQUM28SQaHkwvPrzewNn/YtZQOzl3/EYGLeQNDjfRwNElO6bIwOfPw1ZR9vPJPaMj5yjwND773dq3tsHX1xfz1+8Tx6TpWNkyIjHv3EkINgmsf9n7Bci39ejYDD7sIjjuKZbtLgX+4yrisqnA27sRGUf5meoqvjPf0TgFMfHG3Ji+Qx0eyhZI0VcBIArb8c7GsBQp6du96EHL5xUODTc5+Nwt4tLNxgvjG0QNL8z36/llGr4iGEMS/kgpvMstQvMPx9rl4vz5KjTR3SAQFc3LEZTrAyzJvgYdmijo4/a0wxpTpTc49jS/90hDuNo3Kg4C/BhN4BdW4PwCs+Ma4MVIQlAZ"
+      ]
+    },
+    {
+      "id": "128930b23fd1",
+      "publishedAt": "2026-12-03T05:08:12.507Z",
+      "title": "Bally’s Intralot sets New Year’s Day as evoke takeover date",
+      "lang": "en",
+      "voices": 3,
+      "groups": [
+        "sbc",
+        "igamingbusiness",
+        "gamblingnews"
+      ],
+      "sources": [
+        {
+          "source": "sbcnews",
+          "url": "https://sbcnews.co.uk/sportsbook/2026/12/02/evoke-ballys-intralot-deal-date-set"
+        },
+        {
+          "source": "igamingbusiness",
+          "url": "https://igamingbusiness.com/strategy/ballys-intralot-evoke-clears-regulatory-hurdles"
+        },
+        {
+          "source": "gamblingnews",
+          "url": "https://www.gamblingnews.com/news/ballys-intralot-to-wrap-up-evoke-acquisition-on-january-1"
+        }
+      ],
+      "centroid": "IQLV0DfqPCEo7UMoXbbaHyXZ2skl3fkxTVDECSSlw+AkmioVr+RC9aUEFSRpOfIZ3OrxXwhDGs6hyNsmY934FDQ7JSPRAuAnEtYrRkbh/9nYzc8e2UI3xmfUKEPf3siZ5jUy6yCjOa789Q/nYLK+Gjgfv8TfwwvdaeuvurcG/w4tFyIWEjI9TcrX/s7lOgAtIUdTsz8BQvkTG0bmrtPqQLHky+/J8EI3oO+uNtpC0jrRDig4utK54Lvds/7+7PYnv6mzJv4tNi4LwEYFLQvjUc5BErm6Ief5GioKGyL5Ebz9MW3P2jXx377Y3srpFUfFpccX10LkxQntHyDRxsXcNRpA1BQz9EchThPp6MLsvy8Y1c8IFUPF21QPOw82Bds45Ma/sTPiEUHoTrAH5dAILazh/kX7MyQw5e45SiVY3cDpz+rIJkT51CX9J9m6LObz/kTG3OIp3xvA5jft2DJAgSND5i+2wlM90OUXDj8nxf5EtRQ35QLj+/Ew29cmVQAd",
+      "vectors": [
+        "Hf3j0incLh8b7UUjULDqJBfe4dsm4+lFSDXCBiW4yfQnlyoRqulB+qf8GhJrTPcV4vPcUwU9FN6g1NwyV9DyEj0oHg/j+e0pFOQuL07i7ePXxtsi00E92WHgFU/h4eGW3i01BC+kNLnoAxD/Ybm7Hz8128rkwADadve8oL/+BRkbHSQLITcwQsu+As/pPgcxKkxrpjAKQusfETLqrOfgQbTo3ujW7Dk2p+inGeVP1iXRBiVYv8O82sPOwP8K6vwczrHAKPwnMicDySH4OP3sS8tHD67BFuntDjX5LA38CNHzK1rdzy7z7bPX59HZJFLLmMcP7jznyiDbIhjHvcPZPP021SU090weVxrh88nmxSsG38wSEzHK5VQVIgg2/tM837vXtTnlETvvOZsM5s4KM73ZBTL2LSIr/OAyTA9T37rtz93DI0wN2hLzJdukR+Pn7j3I5eYn3xzX5DD11C49gTJM4xzTyVA67/EYCTQg0gk6uxA/3wjkAvMq3NMbV/UU",
+        "JAfC0yLtQSUlAT4sTMXcFCnc5c0s0Q4jTWPcBh6nyt4aqCoZtPM1864NAzdVNuUh1u8EXQwmH8+24OgbT/cHABg9IzjF9dwsE8kiTTTkDuDjx9Mf1DBA1F3cJjng7c657zs74Ba6L7MD6gvgU7LLEicIuMzdxRfkVPu8xLwQ9As1HBsRFRZGTMvaBNvmNv4cDjpBvz4CKAYCFDz0wd7wN8rlyebbADQprwXOMds60jDkECEfxtrN6sz1sfD97vEyyae8KvsoNRoUw1INIhHmOsM5F7+3J+MCHCwUGCPwFsTsJG7U4i7xys7Z4s7sACbFutMWy0noxwD9HiDR2dfjJhkt5hgl7zgDQP3r4sz00DAf4ugOCjLN1EH7RP8fAegt79u8uyLhBj/vTcYV4tD9JrPl8j/0Mwox4/suPzJQ6crv0ujUMjH1yiX6KeLeGNjzAzO/1eMi4Q/A7yzi3Sc6gRwv7S2t31JBx+oM/zwhtvk7tgcu9vrrA/Mq698yUQMg",
+        "HwLg0F34QBk21z8meLPJIyvVx7YW6PElSk+vDySWvM0qmiYTucxM8qIBJB1yHwAQ4d30YwZnF7+Uoc4gf8/tL0VGKxrSHdsZDdwtT0ngA8vP4sEW7VMcpW/BPDrhzaqC5zEb3BiPQ6UN9BDXZLS4HD4fsLngygjbaMyZ1LABBgQzByYn+Ug6U8719MPgNPw5LEpFvEn1XfkXLGTTobPyRJnivQep41hEj96WWc810li9ETAtrt+k36PVsA/y7/YhqqyjGwM1NUsHuFsLKhHXauU+Dsi+I+38IRUQBjUBE6IeQna94D7x7r/e08P6G1vEpcAezzjfxfnvGiTjvrfdOjpdwvc9+U1GSyT05bfqqy0hv7jzJGW93WIfSClME9Y63r6uqjvjHUHZX7bu69YSKJroBVsKNEMuzvBISylez8Lg0//HFEzn3jcNItCvIP4CDFrU3d8u4Set4Ebz3T5CkBhJ5UOonU01vtUgJEkyz/dStyUz2wTc6O84y9ggTggg"
       ]
     }
   ]
