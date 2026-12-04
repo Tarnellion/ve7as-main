@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-03T05:08:12.507Z",
+  "updatedAt": "2026-12-04T06:02:36.462Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2090,6 +2090,26 @@
         "Hf3j0incLh8b7UUjULDqJBfe4dsm4+lFSDXCBiW4yfQnlyoRqulB+qf8GhJrTPcV4vPcUwU9FN6g1NwyV9DyEj0oHg/j+e0pFOQuL07i7ePXxtsi00E92WHgFU/h4eGW3i01BC+kNLnoAxD/Ybm7Hz8128rkwADadve8oL/+BRkbHSQLITcwQsu+As/pPgcxKkxrpjAKQusfETLqrOfgQbTo3ujW7Dk2p+inGeVP1iXRBiVYv8O82sPOwP8K6vwczrHAKPwnMicDySH4OP3sS8tHD67BFuntDjX5LA38CNHzK1rdzy7z7bPX59HZJFLLmMcP7jznyiDbIhjHvcPZPP021SU090weVxrh88nmxSsG38wSEzHK5VQVIgg2/tM837vXtTnlETvvOZsM5s4KM73ZBTL2LSIr/OAyTA9T37rtz93DI0wN2hLzJdukR+Pn7j3I5eYn3xzX5DD11C49gTJM4xzTyVA67/EYCTQg0gk6uxA/3wjkAvMq3NMbV/UU",
         "JAfC0yLtQSUlAT4sTMXcFCnc5c0s0Q4jTWPcBh6nyt4aqCoZtPM1864NAzdVNuUh1u8EXQwmH8+24OgbT/cHABg9IzjF9dwsE8kiTTTkDuDjx9Mf1DBA1F3cJjng7c657zs74Ba6L7MD6gvgU7LLEicIuMzdxRfkVPu8xLwQ9As1HBsRFRZGTMvaBNvmNv4cDjpBvz4CKAYCFDz0wd7wN8rlyebbADQprwXOMds60jDkECEfxtrN6sz1sfD97vEyyae8KvsoNRoUw1INIhHmOsM5F7+3J+MCHCwUGCPwFsTsJG7U4i7xys7Z4s7sACbFutMWy0noxwD9HiDR2dfjJhkt5hgl7zgDQP3r4sz00DAf4ugOCjLN1EH7RP8fAegt79u8uyLhBj/vTcYV4tD9JrPl8j/0Mwox4/suPzJQ6crv0ujUMjH1yiX6KeLeGNjzAzO/1eMi4Q/A7yzi3Sc6gRwv7S2t31JBx+oM/zwhtvk7tgcu9vrrA/Mq698yUQMg",
         "HwLg0F34QBk21z8meLPJIyvVx7YW6PElSk+vDySWvM0qmiYTucxM8qIBJB1yHwAQ4d30YwZnF7+Uoc4gf8/tL0VGKxrSHdsZDdwtT0ngA8vP4sEW7VMcpW/BPDrhzaqC5zEb3BiPQ6UN9BDXZLS4HD4fsLngygjbaMyZ1LABBgQzByYn+Ug6U8719MPgNPw5LEpFvEn1XfkXLGTTobPyRJnivQep41hEj96WWc810li9ETAtrt+k36PVsA/y7/YhqqyjGwM1NUsHuFsLKhHXauU+Dsi+I+38IRUQBjUBE6IeQna94D7x7r/e08P6G1vEpcAezzjfxfnvGiTjvrfdOjpdwvc9+U1GSyT05bfqqy0hv7jzJGW93WIfSClME9Y63r6uqjvjHUHZX7bu69YSKJroBVsKNEMuzvBISylez8Lg0//HFEzn3jcNItCvIP4CDFrU3d8u4Set4Ebz3T5CkBhJ5UOonU01vtUgJEkyz/dStyUz2wTc6O84y9ggTggg"
+      ]
+    },
+    {
+      "id": "10108fedcc3a",
+      "publishedAt": "2026-12-04T06:02:36.461Z",
+      "title": "Verlässliche Informationen zum Spielerschutz: GGL ergänzt Informationsangebot in Abstimmung mit dem Regierungspräsidium Darmstadt",
+      "lang": "de",
+      "voices": 1,
+      "groups": [
+        "ggl"
+      ],
+      "sources": [
+        {
+          "source": "ggl",
+          "url": "https://www.gluecksspiel-behoerde.de/de/news/verlaessliche-informationen-zum-spielerschutz-ggl-ergaenzt-informationsangebot-in-abstimmung-mit-dem-regierungspraesidium-darmstadt"
+        }
+      ],
+      "centroid": "OufMyRboR1otB0IScansMFXIB9IJrtXqWE7f9y+x3QM/xl5DuuRO0tYyGVMpR8tKqRH0JAkTIMjDtMcZQvMJMgdGFVWj/7c8E9cwZR7oK/Wz08Vk6k5A0T/XMAji/aCb6kYc00HBOZH0IgadKsut+i0hjtLrvGC2UQrRzanTDTIrBBckIjdzVJ8qx8fRMu4rNTpm1ifzSP0PQGrE/8JJF+aggbbt20xIzrYDDPgs3ieiDFIh7Biu2c3qshAiptg4uI3KNaYzKUcSzxUwGev2D8j9EbS4RAfUKjrMKyPHIo/4MR/fCzHq67/LsqgFIBXSrt44xC/cuP3QSTi5ltjpLDIoyhUQyjxBIAa+/Mzm1ARNy+/d9TfU2jAGOxBI0scn5eS1BwDVGTi8MsUnBuYiI8n/FhoDYBxD3u5YN/Y/lbu40R6mRkP941HyLtXrUrXP3y+hx1I+yzP92jm81f8boE8h2i6kxlAxuSfvRTsx9eo2yg8RzxD79rXkAdU8UCAt",
+      "vectors": [
+        "OufMyRboR1otB0IScansMFXIB9IJrtXqWE7f9y+x3QM/xl5DuuRO0tYyGVMpR8tKqRH0JAkTIMjDtMcZQvMJMgdGFVWj/7c8E9cwZR7oK/Wz08Vk6k5A0T/XMAji/aCb6kYc00HBOZH0IgadKsut+i0hjtLrvGC2UQrRzanTDTIrBBckIjdzVJ8qx8fRMu4rNTpm1ifzSP0PQGrE/8JJF+aggbbt20xIzrYDDPgs3ieiDFIh7Biu2c3qshAiptg4uI3KNaYzKUcSzxUwGev2D8j9EbS4RAfUKjrMKyPHIo/4MR/fCzHq67/LsqgFIBXSrt44xC/cuP3QSTi5ltjpLDIoyhUQyjxBIAa+/Mzm1ARNy+/d9TfU2jAGOxBI0scn5eS1BwDVGTi8MsUnBuYiI8n/FhoDYBxD3u5YN/Y/lbu40R6mRkP941HyLtXrUrXP3y+hx1I+yzP92jm81f8boE8h2i6kxlAxuSfvRTsx9eo2yg8RzxD79rXkAdU8UCAt"
       ]
     }
   ]
