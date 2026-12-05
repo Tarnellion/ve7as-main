@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T06:02:36.462Z",
+  "updatedAt": "2026-12-05T14:28:47.456Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2110,6 +2110,38 @@
       "centroid": "OufMyRboR1otB0IScansMFXIB9IJrtXqWE7f9y+x3QM/xl5DuuRO0tYyGVMpR8tKqRH0JAkTIMjDtMcZQvMJMgdGFVWj/7c8E9cwZR7oK/Wz08Vk6k5A0T/XMAji/aCb6kYc00HBOZH0IgadKsut+i0hjtLrvGC2UQrRzanTDTIrBBckIjdzVJ8qx8fRMu4rNTpm1ifzSP0PQGrE/8JJF+aggbbt20xIzrYDDPgs3ieiDFIh7Biu2c3qshAiptg4uI3KNaYzKUcSzxUwGev2D8j9EbS4RAfUKjrMKyPHIo/4MR/fCzHq67/LsqgFIBXSrt44xC/cuP3QSTi5ltjpLDIoyhUQyjxBIAa+/Mzm1ARNy+/d9TfU2jAGOxBI0scn5eS1BwDVGTi8MsUnBuYiI8n/FhoDYBxD3u5YN/Y/lbu40R6mRkP941HyLtXrUrXP3y+hx1I+yzP92jm81f8boE8h2i6kxlAxuSfvRTsx9eo2yg8RzxD79rXkAdU8UCAt",
       "vectors": [
         "OufMyRboR1otB0IScansMFXIB9IJrtXqWE7f9y+x3QM/xl5DuuRO0tYyGVMpR8tKqRH0JAkTIMjDtMcZQvMJMgdGFVWj/7c8E9cwZR7oK/Wz08Vk6k5A0T/XMAji/aCb6kYc00HBOZH0IgadKsut+i0hjtLrvGC2UQrRzanTDTIrBBckIjdzVJ8qx8fRMu4rNTpm1ifzSP0PQGrE/8JJF+aggbbt20xIzrYDDPgs3ieiDFIh7Biu2c3qshAiptg4uI3KNaYzKUcSzxUwGev2D8j9EbS4RAfUKjrMKyPHIo/4MR/fCzHq67/LsqgFIBXSrt44xC/cuP3QSTi5ltjpLDIoyhUQyjxBIAa+/Mzm1ARNy+/d9TfU2jAGOxBI0scn5eS1BwDVGTi8MsUnBuYiI8n/FhoDYBxD3u5YN/Y/lbu40R6mRkP941HyLtXrUrXP3y+hx1I+yzP92jm81f8boE8h2i6kxlAxuSfvRTsx9eo2yg8RzxD79rXkAdU8UCAt"
+      ]
+    },
+    {
+      "id": "dc616a3fa896",
+      "publishedAt": "2026-12-05T14:28:47.456Z",
+      "title": "MLS rides World Cup wave as US and Canadian football betting surges",
+      "lang": "en",
+      "voices": 3,
+      "groups": [
+        "igamingbusiness",
+        "sbc",
+        "gamblingnews"
+      ],
+      "sources": [
+        {
+          "source": "igamingbusiness",
+          "url": "https://igamingbusiness.com/sports-betting/mls-rides-world-cup-wave-as-us-and-canadian-football-betting-surges"
+        },
+        {
+          "source": "sbcnews",
+          "url": "https://sbcnews.co.uk/sportsbook/2026/12/04/betmgm-football-betting"
+        },
+        {
+          "source": "gamblingnews",
+          "url": "https://www.gamblingnews.com/news/entain-data-shows-soccer-betting-quickly-gaining-popularity-in-the-usa-canada"
+        }
+      ],
+      "centroid": "Gi3Ow0P0Lx4kEjMeTsPjG1fH3NQb/QUCVWPH1Si5zfo4g1Q9mKhcsrMrETFQIfAn27oGRABKZL+Sr508UvACNV9HNzbKBNBY4+EbVyTN9Qapz64mrmBdomnRSkXFy5mryDlMsWfbLLDdEya4ZMnGNyoYkdfguyLyUL+bodjYATJr+0U4QDBJLfoP5MbeT9NZREpF4EHyK+TzKXrRxNEdXL3sn/ys2y9DqPS1+NwY5k3UQ0MYnvGk2MfjsQcepOkQsLXdUeEXUAL6v0oGERKwUQshIqGkJRjB+jLjBloENKHNIFzOyDjwysbBqMHjLEDJusgqll+8/hTmXgLOpp3gLlhAxiAVw2g7Mx7xkZjTxzAv6MLO80Syv032Lj5N/a9JwMScx1rLOkInPuTsC+ZkLrgdQlIkHEsFwhAbSBIW2bLS0eqxHknnrEAUGaOWHsHqByynmkFMplz/z03C5R1Lgfox+Ca62nZGnfEEbEdp1eYurDMR7Uvwu/RK1NbgXSdc",
+      "vectors": [
+        "JC7Su074HwgdIzYYRMTPIkzJ6dwRE/8DRlnT0jDD4fUpkUAzrq1Y1dIlASpYPvAe08QJSgQ5Sb+zr5ckbOgORGlOLyW5AdY93OASUzXR7Q28xacLpVxXsG3BOje6z6KW3zVPs2TqPqjsDRi3dMvNPiDwlsvkuw3jL6WdouHZCDhf8D8hPDtFKP4I98rSUtZEOklB9y/gI874JXC+uccESLbsq/Wz0jA7ww+//OEEB1vjPj8gn/+v2tXozfYlwfQNo8TVNt4gWQcFxjj7+Bm/Rxc0Ia2iHgnC/T/t+0cWG7XOHmDUp0P719nHp9H4KCjIwNQeqV6x9QXiOxjerKH1NlZL4RUF13NCNxHrp6vTt0o13sLJADS8xDPxMzhJCsZDucW5yVvETkMoFuzz9exVIropOzQvA2XqygspRh8o36q97uDNJlDxtzcQGqKQFdX1ASq3rytUt03z0l/W6CM4mOAv7Set9n9Fmf7zdE1j3/onnDEZ7lLsx+Ql3bbLXgFk",
+        "FhzL0jsGLioSFDkYNsfsD0XH388c3gUBU1/GwyK8wRkugUc5lqVVqbFKCS9B/fgp2r37QfQ+Z7uKuq45RvIBLVBNRUHJ/c5n7fMlWhLI+f2g2Kgzt2VVoknZQ0/suqCsvjRFumHXGrTOCBO/T8fUMCg7tcjc0DsDWNqRouLoACJa/UBLSBgoJQUU6uzmQ95ePEczzmH6Mun4Inj50Ncjcdb0m/2+7yQ9pADE5uYd1jPnQ0wIquWu4rLonScTnvYRvbvpXtIRPOwCxFMKFCWkQB0gDLGqGii5ACXoDlXwQ7XTIlPT2Sjhyr/OrLLhDlHItssHlETCDRjvXfjHrqfaK2UgrSwywkFALBr7hpvc0SUZ9tnY8ke8yVICGjBG86dDyLei01jdLi4VS+PuHvRSLMIaR18cIyICvwENQCUS0sLxxP65JjfSxFIb/bKsNrX0AUimi0JJnEgR0iu+6B1bgRQv+SHRxmBAo94ZaStezOEstjUNCzL5sfJO4ebqPTVZ",
+        "DjPZyTHjNiI0/B0jXsv1G1/Q1dwgBgkBUlvI9Bu9z+JDkmI8nLlTqqgIJy5FIO0m7bwMMgpXZtGStqlKMvr2JE8qJTDpDthR5tcVRB7a/Aay2s8swUtWqm3jUDm45KHRyDQ9t1jYIsXlID7BUdS+KiwXgfrntxfzV8y6tNDR+TBxBkAxLTNcMe0N06npRc9VRzxL4SX/IfzrLGrH0d8oR7norgGl2C9CptCvB9Yh20a9ODAbqfGj1dvguvYcotUNxLLgTPsPShPqwUMNI/W+WuwJMpq2LhDW8yXcB18FMo/RF03O5DH4ysm9utDXQzjZycdOnGXP+RvnbfbRrKbXHzpF0RgDv2whKyjxn5rV2hc26bnU6UGvv1DxMURG+7NDzt2QxUfNJEcwS+PoDNlvMrsNM1AXKkkjyh8VQPAD47vSyuWfB0P4nSoNLKueCcbaEQitq0Y3s2n51EvB5hE7h/spAiG/22c7sfgATU5i3NwrxCkI0kzvyApaye/yZzdB"
       ]
     }
   ]
