@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-07T17:07:20.528Z",
+  "updatedAt": "2026-12-08T16:50:18.260Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2200,6 +2200,26 @@
       "vectors": [
         "NQS/yiYAKTIuAi0SWZvtOUO+usXl59RBRzLK5zqh1vM6zyQd09QqvsUkNT83PONGyPfqKwk0GZ6z18MtLPn/9Vlk+0qr5rlKAOEfEB/XKd6yyP1Vq0U/wTLRHDrcyqLJzRgtyC7NOLbEIf3cM7+0D1Ejx93i4zniUt7sxsohGwA0EyQ8NQ5Ge7gd6dXgJ/coTztT7RX2L88VM0e84fQhDMzbthu73CwqsrbjOO4j6zjF/0L/6ezk0MT9phZHqeUKvKHzNctJLCfuvkIgIv3cGfAiKNXDIUYCGjfRCDnRMr/qSFDO1i3m5b2evsX1/yjVvuUxABXd5QTZTgC51rjHMjsa0Co33zgbAxr65Mrxvf090sLV506d+jIEJzsnG9NS9vPJ0S/zahv/PN0T8+1BL80eAC0e/jFV39osO+IV1d7Z5Bnv9gDw2gwBLbWpMb3f6y7J0xL93yHn4ivY5gppgRwrwDqz40Ml4QwCJ0Qz5x4qugpIwATuwfIq2vRNVkYt",
         "KQHGuiQJFDw47zIINbf2J03HxMzq5ehBQCzOBiKk6fYo2hkb6dQv4cwgKzI/OslAywrWJhIjLanK27YOKv4JA0VGKznFAqs28+0nEQ3QAeevxfVIvF4mxyPQNkPq0pu0uBs41B3XGK3lJv3cNM/EDFIj3uf00TjdV/bz4tb2EhEvDDQcI/8yf84W+NbhIfUMPy1B6w/7Me8VLUrV1esdDMXbq+fWzyA5s83WMPQx7j3PADT599700s/ymAYize0G15MLNslKPB78ulMRFfvoHuAuMPTMHEf8FjHsDDHWGsTkMkfY0CHz572qtNr89RrMu+0jAxnz4h3zOP6Z6NDIIUIX5Bsn5DkT/A7u6tryvvw11c/f/kie3ir8IR8aFMo05/jnuhfpSxkJI+0Q6uo9MMk6/DAJCyc+4tc3MfMk6+nj4Abl/woD6xAJRcrAHOPuzhvL3Q8E5yzv9zXY5S9rhycmuiTG7FUg1vYONjkt7/0hqSI10P0Gv+It3OBJVyMt"
+      ]
+    },
+    {
+      "id": "309b99eeb58d",
+      "publishedAt": "2026-12-08T16:50:18.259Z",
+      "title": "Glücksspielwerbung im Spannungsfeld von Kanalisierung und Spielerschutz: GGL veröffentlicht wissenschaftliche Studie",
+      "lang": "de",
+      "voices": 1,
+      "groups": [
+        "ggl"
+      ],
+      "sources": [
+        {
+          "source": "ggl",
+          "url": "https://www.gluecksspiel-behoerde.de/de/news/gluecksspielwerbung-im-spannungsfeld-von-kanalisierung-und-spielerschutz-ggl-veroeffentlicht-wissenschaftliche-studie"
+        }
+      ],
+      "centroid": "O+q82D/5R0glD0bqTtnWHiTTz+8R7u4uQEOb7RPlx/Y+wVgcxPU66cP7IDQ/TuQ05hL0LjEvD7/g7NMuRQH6JCVj+A/K7etI+/8aVR3KHPbDttI56zQp6RruK0fT/dvC3hw46SvEGsD3OCXWWcS1KUIZod/gyCfSYbu6ydDXJB0nBSsuEENrPKD9xtToD/QhMDhD9QzkH+gkHln2AN8hK+bAgdL19Ds1t/PPFQoZ/Am7BEsw3N3H1ODk0wobrukZtbToNcoZJjsd2RYCJfTeBuQGHq/ORwn/+w/NCi7RFJfzIiIE9Rm14Lbo1bzmHxXfyNAJ0TvSxfLnHzDMtbDoSBU8xBkUrzcnGwLE9Ov77/A+BBXWA0rf1zMFHCFE6soawtfG9AvoLyfTH8Hz/8chGtolBRskETlE2vgtQu8UxebJy/DAKjb04xzqJMXrVMTZBfeZ5jNKzTL//jLPxCMKozAXBTGt2iEfxxIEOTku6Pc8thk/6vv85ugV9+Q3JkIk",
+      "vectors": [
+        "O+q82D/5R0glD0bqTtnWHiTTz+8R7u4uQEOb7RPlx/Y+wVgcxPU66cP7IDQ/TuQ05hL0LjEvD7/g7NMuRQH6JCVj+A/K7etI+/8aVR3KHPbDttI56zQp6RruK0fT/dvC3hw46SvEGsD3OCXWWcS1KUIZod/gyCfSYbu6ydDXJB0nBSsuEENrPKD9xtToD/QhMDhD9QzkH+gkHln2AN8hK+bAgdL19Ds1t/PPFQoZ/Am7BEsw3N3H1ODk0wobrukZtbToNcoZJjsd2RYCJfTeBuQGHq/ORwn/+w/NCi7RFJfzIiIE9Rm14Lbo1bzmHxXfyNAJ0TvSxfLnHzDMtbDoSBU8xBkUrzcnGwLE9Ov77/A+BBXWA0rf1zMFHCFE6soawtfG9AvoLyfTH8Hz/8chGtolBRskETlE2vgtQu8UxebJy/DAKjb04xzqJMXrVMTZBfeZ5jNKzTL//jLPxCMKozAXBTGt2iEfxxIEOTku6Pc8thk/6vv85ugV9+Q3JkIk"
       ]
     }
   ]
