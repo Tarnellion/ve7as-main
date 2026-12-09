@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-08T16:50:18.260Z",
+  "updatedAt": "2026-12-09T19:04:02.001Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2220,6 +2220,43 @@
       "centroid": "O+q82D/5R0glD0bqTtnWHiTTz+8R7u4uQEOb7RPlx/Y+wVgcxPU66cP7IDQ/TuQ05hL0LjEvD7/g7NMuRQH6JCVj+A/K7etI+/8aVR3KHPbDttI56zQp6RruK0fT/dvC3hw46SvEGsD3OCXWWcS1KUIZod/gyCfSYbu6ydDXJB0nBSsuEENrPKD9xtToD/QhMDhD9QzkH+gkHln2AN8hK+bAgdL19Ds1t/PPFQoZ/Am7BEsw3N3H1ODk0wobrukZtbToNcoZJjsd2RYCJfTeBuQGHq/ORwn/+w/NCi7RFJfzIiIE9Rm14Lbo1bzmHxXfyNAJ0TvSxfLnHzDMtbDoSBU8xBkUrzcnGwLE9Ov77/A+BBXWA0rf1zMFHCFE6soawtfG9AvoLyfTH8Hz/8chGtolBRskETlE2vgtQu8UxebJy/DAKjb04xzqJMXrVMTZBfeZ5jNKzTL//jLPxCMKozAXBTGt2iEfxxIEOTku6Pc8thk/6vv85ugV9+Q3JkIk",
       "vectors": [
         "O+q82D/5R0glD0bqTtnWHiTTz+8R7u4uQEOb7RPlx/Y+wVgcxPU66cP7IDQ/TuQ05hL0LjEvD7/g7NMuRQH6JCVj+A/K7etI+/8aVR3KHPbDttI56zQp6RruK0fT/dvC3hw46SvEGsD3OCXWWcS1KUIZod/gyCfSYbu6ydDXJB0nBSsuEENrPKD9xtToD/QhMDhD9QzkH+gkHln2AN8hK+bAgdL19Ds1t/PPFQoZ/Am7BEsw3N3H1ODk0wobrukZtbToNcoZJjsd2RYCJfTeBuQGHq/ORwn/+w/NCi7RFJfzIiIE9Rm14Lbo1bzmHxXfyNAJ0TvSxfLnHzDMtbDoSBU8xBkUrzcnGwLE9Ov77/A+BBXWA0rf1zMFHCFE6soawtfG9AvoLyfTH8Hz/8chGtolBRskETlE2vgtQu8UxebJy/DAKjb04xzqJMXrVMTZBfeZ5jNKzTL//jLPxCMKozAXBTGt2iEfxxIEOTku6Pc8thk/6vv85ugV9+Q3JkIk"
+      ]
+    },
+    {
+      "id": "ce567031051e",
+      "publishedAt": "2026-12-09T19:04:02.001Z",
+      "title": "Anthony Joshua joins Stake as global ambassador ahead of Tyson Fury clash",
+      "lang": "en",
+      "voices": 3,
+      "groups": [
+        "igamingbusiness",
+        "casinoorg",
+        "sbc"
+      ],
+      "sources": [
+        {
+          "source": "igamingbusiness",
+          "url": "https://igamingbusiness.com/sports-betting/anthony-joshua-stake-tyson-fury"
+        },
+        {
+          "source": "casinoorg",
+          "url": "https://www.casino.org/news/stakes-anthony-joshua-deal-raises-uk-sponsorship-questions"
+        },
+        {
+          "source": "igamingbusiness",
+          "url": "https://igamingbusiness.com/marketing-affiliates/entain-protests-stakes-sponsorship-of-boxer-anthony-joshua"
+        },
+        {
+          "source": "casinobeats",
+          "url": "https://casinobeats.com/2026/12/09/stakes-anthony-joshua-deal-prompts-entain-call-for-wider-ban-on-unlicensed-sponsorship"
+        }
+      ],
+      "centroid": "HhnFxS7h+w4gB0scf9rfQk3F1OQO9vMuNmjX/C+bzuIYtR46v+M38AA3CC9TIfo+79jYVAU2Or2ZzLbsK+zqDT07ISaxA8Zd49AHOiPiDOPSzcM3sTIRvEMGPj/a6b/KwSsu+k/TJaTVBQ7wONLjEjMVqcnh0zbnJdS+1dzg9SZS9iEnEyVIMrjn663PXtxOMTRazVL9RMoWPjLrtvUhMa/TttigBUor1+LQNOki2knSIzIq6uSv0dbSoxUw7PD1w7LZMPgaGRrzzTAcIAXSYeQdGamqIsXlLBzbADjYLLPVQU3q7Dne2rHG6sEECy/WrewT1yvn4h/6URm21sfPLD82qBss8Tw2QRbm7MzZ7TFM5tvu7VS7z1seLCZlAeBgzuC/zDmiMS4ZNuriDc0+IsAGI0nfK0Ie9eMpYvEa5afb5fPYBxPw0h7mEL/MJqzc9SLDrAAz3SwV4SrQ5h5HpD4Z4i+z5jsptd0JGClO5hM6ukokzgX02eA63rUoVg0Y",
+      "vectors": [
+        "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"
       ]
     }
   ]
