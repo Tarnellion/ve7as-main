@@ -1,8 +1,8 @@
 ---
 title: "Chicken Road Review: 98% RTP, Three Versions, Real Odds"
-description: "Chicken Road has 98%, 97% and 92% RTP tables. How to spot yours, the odds of each step, and what the 10,000 cap does to the big multipliers."
+description: "Chicken Road has 98%, 97% and 92% RTP tables. How to spot yours, the odds of each step, and what the $10,000 cap does to the big multipliers."
 slug: chicken-road-review
-status: draft — editor review required (see chicken-road.data.md, "Что проверить до публикации")
+status: draft in Sanity (drafts.slot-review-chicken-road) — editor review required
 checked: 2026-12-11
 ---
 
@@ -41,7 +41,7 @@ On the 92% version the first Easy lane pays 0.95x: stepping once and cashing out
 
 ## What a round costs
 
-Return to player is a long-run average. Whatever lane you leave at, the house keeps on average 2% of every stake on the 98% version, 3% on the 97% version and 8% on the 92% version — as long as the win cap below does not cut the payout. Assuming 120 rounds an hour (our assumption; your pace may differ):
+Return to player is a long-run average. If you cash out early, the house keeps on average 2% of every stake on the 98% version, 3% on the 97% version and 8% on the 92% version. Far exits cost more on the 98% and 97% versions, as shown further down. Assuming early exits and 120 rounds an hour (our assumption; your pace may differ):
 
 | Stake | 98% version, per hour | 97% version, per hour | 92% version, per hour |
 |---|---|---|---|
@@ -87,6 +87,12 @@ With 25 lanes and the odds above, the 98% multipliers return about 98% only for 
 | Around 10x | — | 84.2% | 86.8% | 86.0% |
 | Last lane | 77.8% | 77.8% | 77.8% | 77.8% |
 
+The provider's own promotional screenshots show a different 98% table. There, the last two Hardcore lanes pay 291,216.80x and 3,203,384.80x — exactly 98% at odds of 1 in 297,160 and 1 in 3,268,760. The official demo pays 233,448.29x and 2,542,251.93x on the same lanes, which at the same odds is 78.6% and 77.8%. We do not know when the table in the screenshots was used or whether any casino still runs it.
+
+![Chicken Road promotional screenshot by InOut Games: the last two Hardcore lanes at 291,216.80x and 3,203,384.80x](https://cdn.sanity.io/images/g2lmhk5n/production/8eb37feba9e08b404ddc2b8e0c85a1b063e517fe-1919x1079.png?w=1000&auto=format)
+
+*Promotional screenshot: InOut Games. The multipliers on it are not the ones the official demo shows today.*
+
 In the 92% version every exit returns 92%. So a player who aims for 10x or more gets a worse deal on the "98%" version than on the 92% one. The advertised 98% describes the early lanes, not the far ones with the big multipliers. The 97% table follows the same pattern; we did not find a demo running it, so for that version this is our calculation from its multipliers.
 
 ## Difficulty changes the swings
@@ -113,7 +119,7 @@ The official demo shows a feed of other players' wins in euros and rupees while 
 
 **What are the odds of reaching the golden egg on Hardcore?** 1 in 3,268,760: all 15 safe lanes out of 25, with 10 deadly ones.
 
-**Is there a strategy that improves the odds?** No. The lanes are fixed before you move; the level and the exit point change the swings, not the house's share — except that far exits run into the win cap.
+**Is there a strategy that improves the odds?** No. The lanes are fixed before you move. For early exits the level and the exit point change the swings, not the house's share; far exits pay less, through the win cap and the falling return described above.
 
 **Is Chicken Road real or fake?** It is a real game by InOut Games, released in April 2024. That does not make every site or app using its name legitimate.
 
