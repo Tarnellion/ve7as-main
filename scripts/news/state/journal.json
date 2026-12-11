@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10T20:59:07.219Z",
+  "updatedAt": "2026-12-11T22:02:48.634Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2277,6 +2277,26 @@
       "centroid": "Le6jpw/lNWJL5UHkOM7sTDDh6Moa2+M3Tk3X8xm46fVGkSpIvN5A9cA+LhhUMuFx3sHAOS0rWJrouNwaSO/MIy1BFU2j1rhI49oiTEjwMPLB1+gc6zU7z16tJDu92MbuxBNF4CK1IaTWFAO8UbPj5lAIveb4yFfIRwXarOji/kdEEyI2Nxs/WdMU09vCFQ0NRCBc4DICRSAXKDDF/7g9N7bLj83O7jtWn+7GLMBCxSOaA1Y6177Wy8K5syIMzOsW76D1f8UuOw8CyggSEgfIG+MLMMXLSBL38gf/7lPQK8f1QyG21iTc+qmqytPrNiDXlMoP/0no61vGHyeu5O/fTDcJuC4y4j8THeXG+Nvxq/lE/P/042e31V30NBgyCOJq78rKzhXiLygEIr7yA8s7D6AjCTz4LjI11hAeTOcU26+n2fHNUArv+jQECcbnIJEQ2RHXrCkr0UIi9xXV8R5wlCskvCOT4Us57s/rIA5F+tgarRw9zQXrA8Qj090bFVlG",
       "vectors": [
         "Le6jpw/lNWJL5UHkOM7sTDDh6Moa2+M3Tk3X8xm46fVGkSpIvN5A9cA+LhhUMuFx3sHAOS0rWJrouNwaSO/MIy1BFU2j1rhI49oiTEjwMPLB1+gc6zU7z16tJDu92MbuxBNF4CK1IaTWFAO8UbPj5lAIveb4yFfIRwXarOji/kdEEyI2Nxs/WdMU09vCFQ0NRCBc4DICRSAXKDDF/7g9N7bLj83O7jtWn+7GLMBCxSOaA1Y6177Wy8K5syIMzOsW76D1f8UuOw8CyggSEgfIG+MLMMXLSBL38gf/7lPQK8f1QyG21iTc+qmqytPrNiDXlMoP/0no61vGHyeu5O/fTDcJuC4y4j8THeXG+Nvxq/lE/P/042e31V30NBgyCOJq78rKzhXiLygEIr7yA8s7D6AjCTz4LjI11hAeTOcU26+n2fHNUArv+jQECcbnIJEQ2RHXrCkr0UIi9xXV8R5wlCskvCOT4Us57s/rIA5F+tgarRw9zQXrA8Qj090bFVlG"
+      ]
+    },
+    {
+      "id": "1f21897f5e1e",
+      "publishedAt": "2026-12-11T22:02:48.633Z",
+      "title": "Meerjarige loterijvergunningen verleend aan Beter Lot, de Postcode Loterij en de VriendenLoterij",
+      "lang": "nl",
+      "voices": 1,
+      "groups": [
+        "ksa"
+      ],
+      "sources": [
+        {
+          "source": "ksa",
+          "url": "https://kansspelautoriteit.nl/meerjarige-loterijvergunningen-verleend-aan-beter-lot-de-postcode-loterij-en-de-vriendenloterij"
+        }
+      ],
+      "centroid": "Qeru0yvlA00GGk8WLNjmRzjS/dr++eEOQ0rUOhrP0ORKyCsfrMon1bwzDjs9LtMuzOvxUiJCKbXpzOgda+8ZDTk2BBqV3s8lA+vsQEHbEuLB4L8DtSwr0DXlIUHYvNXK9BxM1mKxK8XLMhjTR77rC1ICpeQSrSTvTADEsuj1GhpC+xkvNCgtLLT86NXJ/NAWEjB35ifkTfgrQj3PBM4cNbTaxe3xBzoa1tvMK7RF113JG0IJzdfJts3kp/z9ys8j0pv4PtUfICslvTwLNgL7VtMDM+3RWg7qFBazTlMJH6vyFCTYAAT42rzl0MnyHjHZ2d/84D7a4QzlPh2xwMC6ISQ2sxc8BUvvFCW33RfTwj0qz/AKBBzlzhUWMz0qz81V8hi63TfnMxHgRds2/dwJHsUHBAonMicf1AYbVRQe0sPIywnZMxcGAi7ZGcevTcHt/AHvvgsczioS5SDQwCUbgTEamyqzrDZJ2fUJND4y5f8h2PQowwUJ8cIa1/ZCNikS",
+      "vectors": [
+        "Qeru0yvlA00GGk8WLNjmRzjS/dr++eEOQ0rUOhrP0ORKyCsfrMon1bwzDjs9LtMuzOvxUiJCKbXpzOgda+8ZDTk2BBqV3s8lA+vsQEHbEuLB4L8DtSwr0DXlIUHYvNXK9BxM1mKxK8XLMhjTR77rC1ICpeQSrSTvTADEsuj1GhpC+xkvNCgtLLT86NXJ/NAWEjB35ifkTfgrQj3PBM4cNbTaxe3xBzoa1tvMK7RF113JG0IJzdfJts3kp/z9ys8j0pv4PtUfICslvTwLNgL7VtMDM+3RWg7qFBazTlMJH6vyFCTYAAT42rzl0MnyHjHZ2d/84D7a4QzlPh2xwMC6ISQ2sxc8BUvvFCW33RfTwj0qz/AKBBzlzhUWMz0qz81V8hi63TfnMxHgRds2/dwJHsUHBAonMicf1AYbVRQe0sPIywnZMxcGAi7ZGcevTcHt/AHvvgsczioS5SDQwCUbgTEamyqzrDZJ2fUJND4y5f8h2PQowwUJ8cIa1/ZCNikS"
       ]
     }
   ]
