@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T22:02:48.634Z",
+  "updatedAt": "2026-12-12T20:50:13.521Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2297,6 +2297,43 @@
       "centroid": "Qeru0yvlA00GGk8WLNjmRzjS/dr++eEOQ0rUOhrP0ORKyCsfrMon1bwzDjs9LtMuzOvxUiJCKbXpzOgda+8ZDTk2BBqV3s8lA+vsQEHbEuLB4L8DtSwr0DXlIUHYvNXK9BxM1mKxK8XLMhjTR77rC1ICpeQSrSTvTADEsuj1GhpC+xkvNCgtLLT86NXJ/NAWEjB35ifkTfgrQj3PBM4cNbTaxe3xBzoa1tvMK7RF113JG0IJzdfJts3kp/z9ys8j0pv4PtUfICslvTwLNgL7VtMDM+3RWg7qFBazTlMJH6vyFCTYAAT42rzl0MnyHjHZ2d/84D7a4QzlPh2xwMC6ISQ2sxc8BUvvFCW33RfTwj0qz/AKBBzlzhUWMz0qz81V8hi63TfnMxHgRds2/dwJHsUHBAonMicf1AYbVRQe0sPIywnZMxcGAi7ZGcevTcHt/AHvvgsczioS5SDQwCUbgTEamyqzrDZJ2fUJND4y5f8h2PQowwUJ8cIa1/ZCNikS",
       "vectors": [
         "Qeru0yvlA00GGk8WLNjmRzjS/dr++eEOQ0rUOhrP0ORKyCsfrMon1bwzDjs9LtMuzOvxUiJCKbXpzOgda+8ZDTk2BBqV3s8lA+vsQEHbEuLB4L8DtSwr0DXlIUHYvNXK9BxM1mKxK8XLMhjTR77rC1ICpeQSrSTvTADEsuj1GhpC+xkvNCgtLLT86NXJ/NAWEjB35ifkTfgrQj3PBM4cNbTaxe3xBzoa1tvMK7RF113JG0IJzdfJts3kp/z9ys8j0pv4PtUfICslvTwLNgL7VtMDM+3RWg7qFBazTlMJH6vyFCTYAAT42rzl0MnyHjHZ2d/84D7a4QzlPh2xwMC6ISQ2sxc8BUvvFCW33RfTwj0qz/AKBBzlzhUWMz0qz81V8hi63TfnMxHgRds2/dwJHsUHBAonMicf1AYbVRQe0sPIywnZMxcGAi7ZGcevTcHt/AHvvgsczioS5SDQwCUbgTEamyqzrDZJ2fUJND4y5f8h2PQowwUJ8cIa1/ZCNikS"
+      ]
+    },
+    {
+      "id": "8be0a78112ad",
+      "publishedAt": "2026-12-12T20:50:13.521Z",
+      "title": "FDJ United to withdraw ZEbet and ZEturf brands from Dutch market in 2027",
+      "lang": "en",
+      "voices": 3,
+      "groups": [
+        "igamingbusiness",
+        "sbc",
+        "focusgn"
+      ],
+      "sources": [
+        {
+          "source": "igamingbusiness",
+          "url": "https://igamingbusiness.com/legal-compliance/fdj-united-zebet-zeturf-netherlands"
+        },
+        {
+          "source": "sbcnews",
+          "url": "https://sbcnews.co.uk/sportsbook/2026/12/11/fdj-zeturf-netherlands"
+        },
+        {
+          "source": "focusgn",
+          "url": "https://focusgn.com/fdj-zebet-zeturf-netherlands-exit"
+        },
+        {
+          "source": "casinobeats",
+          "url": "https://casinobeats.com/2026/12/12/fdj-united-quits-dutch-market-with-zebet-and-zeturf-leaving-unibet-as-its-only-brand"
+        }
+      ],
+      "centroid": "OPvgu1IIHjE0BkEXLcjLKTi92rIGALtQQCzK5T2K0/IUtOchhfRNzb4yJ2dgHsA747bHHN5KIp/dut4qX+cmLh9D/hHA9bZUC9IDRQ3sJdinxLIxpjhBsVrtLEXht7vGxFk4HWnLGprIDxfNWOT2Lkoyhc4BnEDYS/27p78QIQlN4gYYQVQ+Y8Pd0MjEGt0mI0tB1FrLKeU5JFvYu/E4+5HLnf/m/mlEsBC3D+giGWa7KTBb3vywz9LgsxsswOMds535T+Y5Gyohyj0iThm6Wt9DDamoDMXqKkYAKk/bP7T0KFG3nT7myY631bLNOjvTqfM6t27i1TQCQ0XnrI+8DR5yvu0i7D8sVyfiybjOvzVG6fbo1kXTnU36RjBCJ8NbysHLpDP3LBjxYuIjJKA4HL4NTT0lG1031NkPWQo819fHp97xOjjw1EMpCqq+K7nvACyzw/gWpB3j9i4Ssiw9gSQX/TGyvisUweIdQElyviBPyCA2/xvu1r0hw6sgYxkc",
+      "vectors": [
+        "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"
       ]
     }
   ]
