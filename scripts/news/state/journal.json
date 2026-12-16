@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-14T22:49:32.272Z",
+  "updatedAt": "2026-12-16T01:19:03.761Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2360,6 +2360,37 @@
       "vectors": [
         "Kxvqo0HbFxReI1UNCcH5FDHW9qov5/IhID3v9yPAyvAgjjssgd9NwMz7DDFD79lOwc3YSAchLdTNuc0tPev9MxhEPS7n9M09+Nn/LjLm/smbytk/vzRCs0LQR1P4G8G81yRB2znfOqXqJBnYQckoLhcojgHttB7OVx7ft+YBKhknDTJAGy0vWswY4O33HtsGQz9u7BnUM+EKCijFrdInNdDc0AX0EDZqxfLJ/MJV1zbsIUwA/BXOwtLZo+Ds9+UAwKThLvIKIxEZv0ASGzjeT/ckKa7kIvnvBkzwE0b2HLG5Mz+szRz6vMHF2Mr8AivezPks50jw2f7nEgi1z7HZED4m0SMP2DskL/DKycu/uCgu7tb33R3a2CkcFw8w/egxzcLaxQz+Pg3MQcciI7wYNAEBB0oJLiH/6Os5Ux0lydXXz/nvKB4NzDQKFcO2Fcjz5kjuxQcw8ArTzT/p0AJmmgUdsfS5uVlF5gUKQkNQ0O78uSRG1xHlxOot0cwvTxkR",
         "RRnmrU/eHf5rGVADIcnuIjbj+csl5/cwJDTzEiS45Po6mh8rl985zsMDGD06BthIs8m+R+sTQd28wLsvRefgJSFJNTLR5bpUEuP7REIIFs+gwuY0yzg6nkHFVjnaCMGmvSRKv0PITMn8DCy/X9oNITYdlPTlwBzOPSXGyur9NDIm6jFOL1BBbbn72vvnCtwEUkhp7RfVLM4TATKvwNYTG8DU4vEC+Elb0cnQ+s5f20HdC0sj8evdxtzgs9gNAuQIppTqLeP0KSsJuE4sKz3gUvAyHsHaP+IJ9jDqH1bzIaXCMzisxh3/w6fOyNESAhTcoPka4UP04wfdCwHA1bTsKVJXrBgh0EgwQ9DZ6MW4uDEu7NPp3TfWwzcxDRo03vpKvcrSyivuUCfsQMwpHbcxLur+Ej38LR8O4eoiQhEezObn1fzZGgr3xSwlIbqvHsX5y0/gvhAi8RXMxxvp5hdplwoay++5qUou2/cQRU5/1Qv9uSJE2BTk0dchvL4uRw7p"
+      ]
+    },
+    {
+      "id": "0b6615e31512",
+      "publishedAt": "2026-12-16T01:19:03.761Z",
+      "title": "Betano becomes official sponsor of CONMEBOL Libertadores and CONMEBOL Sudamericana",
+      "lang": "en",
+      "voices": 2,
+      "groups": [
+        "sbc",
+        "igamingbusiness"
+      ],
+      "sources": [
+        {
+          "source": "g3newswire",
+          "url": "https://g3newswire.com/betano-becomes-official-sponsor-of-conmebol-libertadores-and-conmebol-sudamericana"
+        },
+        {
+          "source": "sbcnews",
+          "url": "https://sbcnews.co.uk/southamerica/2026/12/15/betano-conmebol-football-deal"
+        },
+        {
+          "source": "igamingbusiness",
+          "url": "https://igamingbusiness.com/marketing-affiliates/betano-sponsorship-conmebol-club-competitions"
+        }
+      ],
+      "centroid": "/ym000HRThsQFz4BQurvIEzNyLUg/txSYEXm3R2ZuhJNrjgvo+perrwrHEVWENw54OTqNQMgM86c0NpBPAAeFj0UJEDgBtdl+vcUNQbZH96evr8ItjMooVQMLV3M26Ct50E2t0PWCYHQNw3rNrYCHTspjcPMxDP0Xt7Jt+LlMy5ZDv0iHkMyIN8N7/X7K8oJMyVR3SUEH90AJ2TfrPoXQbYCqv+x3EQ/qe2598oi/kvAKDwo48+wzYrhuxAKs/MLlcrtSOZLLDfa1iceFwTIUOQmFMOaIffgIAvaDSoAEsHUIUug20jg36S1zMISCSb05uYis2jMyyHdLyOfwqDd9BRA4Soi+0tKLkDx6srQnzRf0/bY7DDD40IISjdI9MA82rW4zEfPPDP0P+MQ8sVaHb0mDislDD4f3Ac/PCo30tTC6QHWJ/YV4zIKHaetJM7O/hK+yTortTj02T3E1gY6iSgr0PWq+Fc+uQ74RE8/6AhCuRgK6iHuwdg+5+UlN2Ek",
+      "vectors": [
+        "+iTC4DHcOBQPFTH6MfHxJUHQyconBd5FVjrp1xuexBROsDIrrPJPusIrGTBKDOY84e/rKgklJNSt2to7M/kUED0FFCXi9t9W8f4OGQzcH+e2wMz/wysiskUHI0fY46617zgut0LZEoHZKAfoNdEAEzAnnM7Vzi/oVOTXyePtNCpEBfwbFT8vE90F6OgIHcgJMB5Q5BsDFucIJVrmwwYMNLr9sf224EIyv+LH/d0sAD67HSgq7dm505j4zgsNuvoGoNP9OuA/Iyri3R8kGvnPO+oYGNqrG/LjExLfCyL9C9LgK0Gh1DPm97Cz2c4NCyrx5+wgv1/L1CHbNCOszKHk8RA14iQk/0dAK0L38tfntS5T4ejc8CjH7jcCOjFC9Ngv3rvG1T3SNyL2N+UW8dJOEccqDxghCD4k6QEvKCc3z+LG7PzUIPEH6DIDD7GrJdLUBgzXzDIwuTDw4SbN3w0znB4v5/LF80Y9vhn4OUA37Bw7whEI3hby1dgw5uomM2Qi",
+        "Bimn0EvDUyYPIkgbSvT4GFbS2qwT3uBOaUPb5xOetRJIuDgor99wqr4jHFRGAt4y+ervN/8YSNOj0dM8QPwlDjciQ0fjIdJeAfYnUvbtGdKeu7wNuycXkz76JmLG2pPB3UY2rETOBJ7KPgnvJ6MQMjsimMjXyjP1VevArfLtLyJgFwAsDzk0OeIb9A7uOdUILxtK4yv/HeTpKFvTouonQ9D9rxjC3EQ3pPu/6LoXAFjONEQd7NSvwoHMrRcJxfYQnsHnVuxPMT/LwCMZDwvDSN0zALqmH/LvIPjSDioHHarPHVWx7kzlua3Ez8kZABj05dQlsW7oySDnHiadvcfX/Ac44iYT/kRLMjve7MC+jz5c2/3W9SjV6T3/PTlA/a5F7r6luz3bNEDoM+kN7cJgJ8UJETEnFBYq0BRISiMi4NLO4g/mIuoN1DEIGqbBJcjN+hC3yEYjuTnx2EbF1AI5ji4d2fOcAFInt///QU0q8fZAqAMDCi3xwORM6espLUYf",
+        "/yTC0TreUBQOCzXwPt3nGz7RwbUeFd5UTkT04SKkxA1BtjAxofBJuMIpGz5eHtYvztjoMwAbJM2azuo+NgocHjMUEErj+9xm//MFLQzLH+mYzcILtD02smYhNFzP3LGj7jky0zXkA4HYNBbvObr4DDwpi8DDwC0CX9PPvdrbKzNWDP0aL0QpD+QH9u36Is4JLy9F2CIKI9MNHmPrsP8PPqoMsOqs4DlIqe+0/88a+z7GID0m1cq53Z3iwwwHrekKltPlO+5EKTLo6yoUFgjSXesgH8CSIgTWKRXkDCn9DNLVEj2l2kza76K4x7wNDSb57PUauVO80RveLhmpyY3i8iBG5ism9kZDIjT/5NLTrCVbxgPf5Da82EQWWS9F8MU0y7fK307LOy4AROEJ+sdNGrk1Bi8gBVYH4f84OCs90c/A8vrSLAoo8icQKbGwG9zV+Be20iwjvzQA20DG2AE2iSUqt/6s9ltIxg3yRVFO4AI+zzAR3hrqudYx7OAXOGQj"
       ]
     }
   ]
