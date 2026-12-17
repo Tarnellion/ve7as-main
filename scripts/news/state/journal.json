@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-16T16:03:16.585Z",
+  "updatedAt": "2026-12-17T11:45:36.289Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2417,6 +2417,32 @@
       "vectors": [
         "KO7brUjgQjoqNRX3SNTaCy/3x8sXKdUtQFTOCBbVzQILn1M1wus2zcTpEBlEE91C2c/ZM/AsC6/GztUnRgP8IidGAwfW3sJEAdEiMiO8GOnft98q7zgexyrrLVrGzZ6u4AwQ8TThGMUBJgzLMNjTF0YYtKgEsT3kQAG76OnXFUNF+AU8PT8iSAQC39PXS+INWTRHzBHZOfZOF1Hiy8IpNcTquOXRxh46y926Muk33BuwJ0sq1tvivr3nn9v93Pcft7XWS+MlNh8U0O8UGfPUQf0hDbnBCBXmFFDgFi7xFdrTLT+61in07szv5bj7HDjvrec78B3e1/PuKhjxr7r6FjAY2vQJ+0IwQhvwy7D+rRVS7uTmCUuj1kT7Ey5D+Ndcz8P35iXnMh3hJbcN/gcnINoSGT0BH0Ex2gMoL+0y++Phz+XeMSDw6A0B+qbDFrL4ESm71AY93h/3B/bF2iFWgS8u7B3F4C1BzAIVUCci4AAz1Dc7/AT01eox8/cJVDj/",
         "Hgnuvz3MKiUdMh35VdflACf91dshH9ktRUDUChbY1AAKpUQQ2u0f0rb47zE3FuwuvvDzKfUkBcvO1eYeUw//JDY58w7Y1tY89OEdHDLKHfb5w9ge3yAXwif3LVPVx7CkCQAI7BziIb74JRDWN+HaIzkUzecHuC7gQgfTy+LDIyAa8gNAPS8tTe8D7dHaK8wMOSU70h3ROPdNH0DdytYaLMXMxd7f3CAzue+7SfRM0iOjL0Qk6sDVu7zZxuoM1RIvw8bJO/AiLhMS4A8dLPvEPPQJBc+7/ALz/z/pEyLtONT6NRXa0SPx/bbr58EDIUDvueQp2ij31vHbEiHYvMbzHTMP2gAj6EgmRhz15cjpwhFJ6OntJy+v0UD9E0BL7uE/8MzxzSrwHBPpKrop8hYjE+knChIaNzcuzg4QMhU84OfHyu/oPC/y6yICDa/UHbXgBza04AtJ6Cr14inT0BcrgS0K7xrT9zY1wP0UQz4V99cc0C8i6/703d8r3fsKPikZ"
+      ]
+    },
+    {
+      "id": "1556d5e651dd",
+      "publishedAt": "2026-12-17T11:45:36.289Z",
+      "title": "NGCB Chairman Dreitzer reappointed for new term by Governor-elect Ford",
+      "lang": "en",
+      "voices": 2,
+      "groups": [
+        "igamingbusiness",
+        "gamblingnews"
+      ],
+      "sources": [
+        {
+          "source": "igamingbusiness",
+          "url": "https://igamingbusiness.com/legal-compliance/dreitzer-reappointed-ngcb-chair"
+        },
+        {
+          "source": "gamblingnews",
+          "url": "https://www.gamblingnews.com/news/ngcbs-chairman-to-retain-position-under-nevada-governor-elect"
+        }
+      ],
+      "centroid": "PxHS0DH2UCIN+jD4HczOJVT6ydEV4vRHQiar/T+Q1s8ZqxcZoxY9AcoOFS1XLcY34OLZROMmJc+h6L0mUs/jKUEsHULK/rA8H98CPxP9IQTb8ABfyCYtuy/yGE3d07fQuRQj5Ta7HcauN/3jOsjlAjIktK334RwHQw7X4uLvGfs1CycEJyU3QLzn+evhKOUUNAxN5C/qJssZEjnVzuU1MOG2wODv6Rc3+unWKdA84BvYEToqz/nq1Mntst4V7d47zqzcP+v6Mhz90CcqJQ3sKwQnGcnSCPES5BrlICbvIroGERLQ0jrs0avayOoKDknSrNtM7kHg2frqLiDB1t7vBD852zor7SpEOvnf88jxxjI/0sQEA1LEyh0mAS0259w/6fLc0y3MSTjUOe8C9PstFdsT/yYnIxoT4PUYSN8x3rDfshDFBkDo3EYZ8dDWVL3gJg/C0xEYtTL61/7S0CUogQgR2QfA3Rgv1uMmHzYt8DRFwRIo0PsE6OYF3NgrPC0j",
+      "vectors": [
+        "QxTfvj8IQSAEBDgHEMbFJVz2wNYZ4/lGQii1CDeN2dEZsw0VqhA4CsITGC5VLto55OfkQughJdSn5MMzQ9XuLEUbIDrbC7U0Fur5OxMAIf/f7P9XwyMnsij9EkLf1KbVthoc6TLDKLy5MPPjOczp+jIhrbQC5h8MOgna8OntHfg0CywCGSEvS8XqBObdKO4VKwtH5zLbHdsN9y7ZwOs6KOq+y93z4gVDC+/dGM006SDVFTcb0/Tu1sb4veQK9+g60arfO//6OQ0AzTIYKA3gHfwxF87n+ugR5xTmDyn3JMH2CA/W0jrz1KTKzesNDkPOuetM6j7o4er4HyLA0t3q9z8s6ysk+TBHRgLd9rb3wTo60MH/AE7N2Rkd9iBA3exE6/3c1B7LSCXJL/UO8vElEuYFACYlNB4M1/MZVto34LfrtRHHCD/f30Yf+OXVUbXVKQfJ0gwOwi/z2AbR4DExgf8S3f+14Rcv2uUfICwp8SxIxQon1/gC+OwP5dkZNScq",
+        "PA/E5iHjYCQW7ibnK9TZJEsA0soP4vBHQiSf8UmT1MwZoiMenB1D99MJES1ZLLA1293NRd4sJsub7bcXYsjXJj4/Gku38KtGKtIMQxP6IQnX9QFmzSk0xTjlH1nb0cnLvA4r4DuzEtChPwjjO8ThDDMovKXr2hkBThPU0tvxFf83DCEHNypBNLLj7fHlJ9oSPQ5T4Sv6MLolMUXR3uAvONettOTr8isp5uLOO9JF1xXaDTw7yv/l0Mzipdcg4dM8y6/YRNT7Kyz60xo+Ig35Ow0bHMS8GfsT4SHlNCPmILIZGxXK0TrkzLLsw+oGD0/WnclM9ETX0AzaPh7B2971Ej5HyUwz3yNAK+7h8NzqzClF1ccKBle5uiMvDT0r8sk65+bc0jzNSk3hROj09QY2GM4j/yYqERYb6vgXOeQr26jTrw/CBEHz2EYU6bnXWMftIhi71BYjqDYC1fXSvxgdgRIP1BHM2Bkv0uEuHUEx8DxBvRspyP4F1t7609dARDMb"
       ]
     }
   ]
