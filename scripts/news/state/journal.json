@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-17T11:45:36.289Z",
+  "updatedAt": "2026-12-18T11:26:21.694Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2443,6 +2443,26 @@
       "vectors": [
         "QxTfvj8IQSAEBDgHEMbFJVz2wNYZ4/lGQii1CDeN2dEZsw0VqhA4CsITGC5VLto55OfkQughJdSn5MMzQ9XuLEUbIDrbC7U0Fur5OxMAIf/f7P9XwyMnsij9EkLf1KbVthoc6TLDKLy5MPPjOczp+jIhrbQC5h8MOgna8OntHfg0CywCGSEvS8XqBObdKO4VKwtH5zLbHdsN9y7ZwOs6KOq+y93z4gVDC+/dGM006SDVFTcb0/Tu1sb4veQK9+g60arfO//6OQ0AzTIYKA3gHfwxF87n+ugR5xTmDyn3JMH2CA/W0jrz1KTKzesNDkPOuetM6j7o4er4HyLA0t3q9z8s6ysk+TBHRgLd9rb3wTo60MH/AE7N2Rkd9iBA3exE6/3c1B7LSCXJL/UO8vElEuYFACYlNB4M1/MZVto34LfrtRHHCD/f30Yf+OXVUbXVKQfJ0gwOwi/z2AbR4DExgf8S3f+14Rcv2uUfICwp8SxIxQon1/gC+OwP5dkZNScq",
         "PA/E5iHjYCQW7ibnK9TZJEsA0soP4vBHQiSf8UmT1MwZoiMenB1D99MJES1ZLLA1293NRd4sJsub7bcXYsjXJj4/Gku38KtGKtIMQxP6IQnX9QFmzSk0xTjlH1nb0cnLvA4r4DuzEtChPwjjO8ThDDMovKXr2hkBThPU0tvxFf83DCEHNypBNLLj7fHlJ9oSPQ5T4Sv6MLolMUXR3uAvONettOTr8isp5uLOO9JF1xXaDTw7yv/l0Mzipdcg4dM8y6/YRNT7Kyz60xo+Ig35Ow0bHMS8GfsT4SHlNCPmILIZGxXK0TrkzLLsw+oGD0/WnclM9ETX0AzaPh7B2971Ej5HyUwz3yNAK+7h8NzqzClF1ccKBle5uiMvDT0r8sk65+bc0jzNSk3hROj09QY2GM4j/yYqERYb6vgXOeQr26jTrw/CBEHz2EYU6bnXWMftIhi71BYjqDYC1fXSvxgdgRIP1BHM2Bkv0uEuHUEx8DxBvRspyP4F1t7609dARDMb"
+      ]
+    },
+    {
+      "id": "31a4f56e423e",
+      "publishedAt": "2026-12-18T11:26:21.694Z",
+      "title": "Kansspelautoriteit legt beslag op ruim € 500.000 van illegaal gokbedrijf",
+      "lang": "nl",
+      "voices": 1,
+      "groups": [
+        "ksa"
+      ],
+      "sources": [
+        {
+          "source": "ksa",
+          "url": "https://kansspelautoriteit.nl/kansspelautoriteit-legt-beslag-op-ruim-eur-500-000-van-illegaal-gokbedrijf"
+        }
+      ],
+      "centroid": "TtHUtyoCIE4MKy8lNenRGVjX4eLv9MgyUjfcEAa50Ok2rTomptNIu88IED5FKcs2yO8aU+suOp7OysgNaxoX+itHODSi6N8LDuYfVivjJ+ysvrgm+C4wty/fVkTqwNC1/gou3WDBM9LLOSTQYbnXQHEW2s3vvCznWerNxPQTKmRN1AEfKD1MQ8//9dnmEecTKzFWvy/qQw1pSzzz8NX3G67hvd3l3DIe08TbFtQv11jmFkIO4NS0z8mvpggJxMUGu4zLS9YVSSY6yzUaPBnaJbwwRdjVVgnqGx2cQ07DSaj5FgvK0APn8vHOodDVByznufr+zDHlswb1TCGt4sLWAPc+pTFR2Cn5FSva9+j6wT8m2c3nCBvV7wobTxVM8tE78vXN2x3wKiEGU9Xv+N4SMbop8/0ybEgU490GWQoKwr7gqv7fMwgM/DvvHq63Psj1FBHT1wEsxTwgxu/HsgUVgTH2xSmW4SpN6s0GPS1EBd4m3AMizu8T9cRI9uAkGAQ4",
+      "vectors": [
+        "TtHUtyoCIE4MKy8lNenRGVjX4eLv9MgyUjfcEAa50Ok2rTomptNIu88IED5FKcs2yO8aU+suOp7OysgNaxoX+itHODSi6N8LDuYfVivjJ+ysvrgm+C4wty/fVkTqwNC1/gou3WDBM9LLOSTQYbnXQHEW2s3vvCznWerNxPQTKmRN1AEfKD1MQ8//9dnmEecTKzFWvy/qQw1pSzzz8NX3G67hvd3l3DIe08TbFtQv11jmFkIO4NS0z8mvpggJxMUGu4zLS9YVSSY6yzUaPBnaJbwwRdjVVgnqGx2cQ07DSaj5FgvK0APn8vHOodDVByznufr+zDHlswb1TCGt4sLWAPc+pTFR2Cn5FSva9+j6wT8m2c3nCBvV7wobTxVM8tE78vXN2x3wKiEGU9Xv+N4SMbop8/0ybEgU490GWQoKwr7gqv7fMwgM/DvvHq63Psj1FBHT1wEsxTwgxu/HsgUVgTH2xSmW4SpN6s0GPS1EBd4m3AMizu8T9cRI9uAkGAQ4"
       ]
     }
   ]
