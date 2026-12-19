@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T11:26:21.694Z",
+  "updatedAt": "2026-12-19T10:51:54.998Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2463,6 +2463,26 @@
       "centroid": "TtHUtyoCIE4MKy8lNenRGVjX4eLv9MgyUjfcEAa50Ok2rTomptNIu88IED5FKcs2yO8aU+suOp7OysgNaxoX+itHODSi6N8LDuYfVivjJ+ysvrgm+C4wty/fVkTqwNC1/gou3WDBM9LLOSTQYbnXQHEW2s3vvCznWerNxPQTKmRN1AEfKD1MQ8//9dnmEecTKzFWvy/qQw1pSzzz8NX3G67hvd3l3DIe08TbFtQv11jmFkIO4NS0z8mvpggJxMUGu4zLS9YVSSY6yzUaPBnaJbwwRdjVVgnqGx2cQ07DSaj5FgvK0APn8vHOodDVByznufr+zDHlswb1TCGt4sLWAPc+pTFR2Cn5FSva9+j6wT8m2c3nCBvV7wobTxVM8tE78vXN2x3wKiEGU9Xv+N4SMbop8/0ybEgU490GWQoKwr7gqv7fMwgM/DvvHq63Psj1FBHT1wEsxTwgxu/HsgUVgTH2xSmW4SpN6s0GPS1EBd4m3AMizu8T9cRI9uAkGAQ4",
       "vectors": [
         "TtHUtyoCIE4MKy8lNenRGVjX4eLv9MgyUjfcEAa50Ok2rTomptNIu88IED5FKcs2yO8aU+suOp7OysgNaxoX+itHODSi6N8LDuYfVivjJ+ysvrgm+C4wty/fVkTqwNC1/gou3WDBM9LLOSTQYbnXQHEW2s3vvCznWerNxPQTKmRN1AEfKD1MQ8//9dnmEecTKzFWvy/qQw1pSzzz8NX3G67hvd3l3DIe08TbFtQv11jmFkIO4NS0z8mvpggJxMUGu4zLS9YVSSY6yzUaPBnaJbwwRdjVVgnqGx2cQ07DSaj5FgvK0APn8vHOodDVByznufr+zDHlswb1TCGt4sLWAPc+pTFR2Cn5FSva9+j6wT8m2c3nCBvV7wobTxVM8tE78vXN2x3wKiEGU9Xv+N4SMbop8/0ybEgU490GWQoKwr7gqv7fMwgM/DvvHq63Psj1FBHT1wEsxTwgxu/HsgUVgTH2xSmW4SpN6s0GPS1EBd4m3AMizu8T9cRI9uAkGAQ4"
+      ]
+    },
+    {
+      "id": "22959368f9fd",
+      "publishedAt": "2026-12-19T10:51:54.998Z",
+      "title": "MGA Issues Interim Performance Report for January to June 2026",
+      "lang": "en",
+      "voices": 1,
+      "groups": [
+        "mga"
+      ],
+      "sources": [
+        {
+          "source": "mga",
+          "url": "https://www.mga.org.mt/mga-issues-interim-performance-report-for-january-to-june-2026"
+        }
+      ],
+      "centroid": "Kie2qmH7OVo080rOKq3aK3Dg254VA/g7Yy6n2z2LtP04nEw0sO1h6LsuPCE+/Lxdq7vNT/pDMKXsr8kgfwEENC4uDSunyMgqvcUWU0fsEsa6yeIR2ltQyFPUKlbfpo7BzitM2SawOoLOLuupVLUjMggQ0M7bqFi6bgemzt7uFDNd/RAlHzUwOMsA4bnNWdIiJBxt5FbyPfk3HGSutMUqTKesn8bL9xdNpvzLFfBbzwqzMEpBv97xvKvXix/63eYhsLjFadcUMCwc7zIYIRXdQNMNANHXTzPd90brAGHkH6n1LVa4AxsOuaLA0tP2CB8Gq+Qs/1/60gThOB2zx8vFREUxzSUe+F0xKeb22LLgjTIv8tvd9li+317jJPlL/uJb07zb5BTbAzvPSpLm5txHV8cFJzr7P0IUyf9McAQ65re+vu29R2X77RgIR9HKFMjvzjrh0Bk/3FrixxPJywZBhRo32CiQ5EMcy/f/NxNLFs06rCst5Pvm2/YtztcfP203",
+      "vectors": [
+        "Kie2qmH7OVo080rOKq3aK3Dg254VA/g7Yy6n2z2LtP04nEw0sO1h6LsuPCE+/Lxdq7vNT/pDMKXsr8kgfwEENC4uDSunyMgqvcUWU0fsEsa6yeIR2ltQyFPUKlbfpo7BzitM2SawOoLOLuupVLUjMggQ0M7bqFi6bgemzt7uFDNd/RAlHzUwOMsA4bnNWdIiJBxt5FbyPfk3HGSutMUqTKesn8bL9xdNpvzLFfBbzwqzMEpBv97xvKvXix/63eYhsLjFadcUMCwc7zIYIRXdQNMNANHXTzPd90brAGHkH6n1LVa4AxsOuaLA0tP2CB8Gq+Qs/1/60gThOB2zx8vFREUxzSUe+F0xKeb22LLgjTIv8tvd9li+317jJPlL/uJb07zb5BTbAzvPSpLm5txHV8cFJzr7P0IUyf9McAQ65re+vu29R2X77RgIR9HKFMjvzjrh0Bk/3FrixxPJywZBhRo32CiQ5EMcy/f/NxNLFs06rCst5Pvm2/YtztcfP203"
       ]
     }
   ]
