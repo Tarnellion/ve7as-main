@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19T10:51:54.998Z",
+  "updatedAt": "2026-12-20T10:55:49.894Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2483,6 +2483,32 @@
       "centroid": "Kie2qmH7OVo080rOKq3aK3Dg254VA/g7Yy6n2z2LtP04nEw0sO1h6LsuPCE+/Lxdq7vNT/pDMKXsr8kgfwEENC4uDSunyMgqvcUWU0fsEsa6yeIR2ltQyFPUKlbfpo7BzitM2SawOoLOLuupVLUjMggQ0M7bqFi6bgemzt7uFDNd/RAlHzUwOMsA4bnNWdIiJBxt5FbyPfk3HGSutMUqTKesn8bL9xdNpvzLFfBbzwqzMEpBv97xvKvXix/63eYhsLjFadcUMCwc7zIYIRXdQNMNANHXTzPd90brAGHkH6n1LVa4AxsOuaLA0tP2CB8Gq+Qs/1/60gThOB2zx8vFREUxzSUe+F0xKeb22LLgjTIv8tvd9li+317jJPlL/uJb07zb5BTbAzvPSpLm5txHV8cFJzr7P0IUyf9McAQ65re+vu29R2X77RgIR9HKFMjvzjrh0Bk/3FrixxPJywZBhRo32CiQ5EMcy/f/NxNLFs06rCst5Pvm2/YtztcfP203",
       "vectors": [
         "Kie2qmH7OVo080rOKq3aK3Dg254VA/g7Yy6n2z2LtP04nEw0sO1h6LsuPCE+/Lxdq7vNT/pDMKXsr8kgfwEENC4uDSunyMgqvcUWU0fsEsa6yeIR2ltQyFPUKlbfpo7BzitM2SawOoLOLuupVLUjMggQ0M7bqFi6bgemzt7uFDNd/RAlHzUwOMsA4bnNWdIiJBxt5FbyPfk3HGSutMUqTKesn8bL9xdNpvzLFfBbzwqzMEpBv97xvKvXix/63eYhsLjFadcUMCwc7zIYIRXdQNMNANHXTzPd90brAGHkH6n1LVa4AxsOuaLA0tP2CB8Gq+Qs/1/60gThOB2zx8vFREUxzSUe+F0xKeb22LLgjTIv8tvd9li+317jJPlL/uJb07zb5BTbAzvPSpLm5txHV8cFJzr7P0IUyf9McAQ65re+vu29R2X77RgIR9HKFMjvzjrh0Bk/3FrixxPJywZBhRo32CiQ5EMcy/f/NxNLFs06rCst5Pvm2/YtztcfP203"
+      ]
+    },
+    {
+      "id": "ee76e64b669b",
+      "publishedAt": "2026-12-20T10:55:49.893Z",
+      "title": "New York City’s First Legal Casino Poker Room Opens to Packed House",
+      "lang": "en",
+      "voices": 2,
+      "groups": [
+        "casinoorg",
+        "gamblingnews"
+      ],
+      "sources": [
+        {
+          "source": "casinoorg",
+          "url": "https://www.casino.org/news/new-york-citys-first-legal-casino-poker-room-opens-to-packed-house"
+        },
+        {
+          "source": "gamblingnews",
+          "url": "https://www.gamblingnews.com/news/resorts-world-new-york-city-opens-big-apples-first-legal-poker-room"
+        }
+      ],
+      "centroid": "K+nwy1vgQxhHDDYMOLjQHFDmzewW9yQ1ODHmBz67s+pHvkEqq7Ys1M/yESI8OtIuwf6iQQAuNci10tIzPeoBDiZbJBaz47cQ+MobGxfiCO7G6NFOvUEvvUvcYjrl28XV1Cgvy03fNOn8+jXUPs3XFywSrNcM2Dj/MPbCxN72DBYbABwnMxIuJ8sd6e73NvIyH0E21SDgAPcPHTnYutURM8zp4u3V8TNL0L/iJtdG0ErbTi4o7hXNvtL4qAYOvf0cxqzjH/YC9TTprwwiMQbGVd4fJdTED+8IFinxMk/zCdfUGyvPxBvrx6vV88P56zLdtPVGAifXthXyUAzh2bnjHiknvQUh0wotOgDh6cXTyyUi2+DgHj3XzjIoFyUsw+AsyuDZuzDRLC35b8gO89ElGNApEjMVJyQB4+wPWPEE3uPszf365Pv41wYpKdnKFurv+SvHrC5AzjHuyhjJ5DNegRtKvevF3zoQ1fMROSJT1gZmtxkn2Bor8QUu590jUw4h",
+      "vectors": [
+        "Itjbz1bhShdLCToQMK/GGkrqz+v180MtJznqEzW4se1JyTsor7o209XvEyNIN7c0wf2jP/4gN8i63sYxI/cHBythKy6f57wK8tkhDBvcB/rO4M9L0UA1vUzbYUzj3cvg3Cc+2DbyOO0D/jnVR9DQEi4qve0S2Df8J/+/1tQHDB0T9xUjLgIlMtUZ4/v1NOstGzs20Azs/wALHz7Nu9oYPMLv2PXZ6ixQy8XSCNtKwkLkcjoq6xjMtsz0oQ8TwREpvJfeM/oG/TLjrAodK/rST+UqIdO1DPILGBX2NkoDDtvRJxzPuxnsxK3n+eH6+CzRuOtABjDYuxDuTgLl5rvrHyERwQYhxwIwOPva98ji1xog4uHWFz3n4TcXFSE0zdgwx9bdqj/OITL8bND/9sYpGtUrASoSLCr05PAZQ+UR49/g2vAD3PXu2voxIOa8D+bv9SrFtCcz2S/V0ija1zNfgSBGvt++7jkGzvIKHSZT1g9YxxQSyyYd6Q05/88yTBAq",
+        "NPsGx2DfOxpDDzMIQMLbIFbiy+w5/AQ+SSji/Ei9tehEtEgrqLIi1cr1DiAxPu0pwQChQwE+M8ivx+A0WN36FiBVHPzI37MW/roUKhLoCuG98dNQqEEovEndZCfm2L7JzSkgvGbLMOT19jHTNMvfHCn6mb8F2DgCOezFsejjCw4iCiQrNyM4GsAi7uD5OPk3I0g23DXTAO0TGzTjuM8LKNfk7eXS9ztG1LnzRtNB31LRKCIm8BLOx9j+sPwJuekP0cHoCvH+7Dfwsg4oOBO6W9YUK9bVEesGEz7tLlXiA9PXDjrOzR3qyanC7aP53jjpsABN/h7XsBr3URbczLjaHTE+ugQh3xIpPAXp28HCvjAl1N7rJT3HuS06GSkluegpzerWzSDTOCj3cr8e8d0gFcomJTwYIh8Q4ekDb/322Ob4vwzw6wMD1RQhM8vZHe7u/izKpDVOwjIIwgi38jNdgRZOu/jNzjsb2/QZWB5T1fx1px885gw5+v0jz+wTWwwX"
       ]
     }
   ]
