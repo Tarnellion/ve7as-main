@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-20T10:55:49.894Z",
+  "updatedAt": "2026-12-21T13:05:27.784Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2509,6 +2509,32 @@
       "vectors": [
         "Itjbz1bhShdLCToQMK/GGkrqz+v180MtJznqEzW4se1JyTsor7o209XvEyNIN7c0wf2jP/4gN8i63sYxI/cHBythKy6f57wK8tkhDBvcB/rO4M9L0UA1vUzbYUzj3cvg3Cc+2DbyOO0D/jnVR9DQEi4qve0S2Df8J/+/1tQHDB0T9xUjLgIlMtUZ4/v1NOstGzs20Azs/wALHz7Nu9oYPMLv2PXZ6ixQy8XSCNtKwkLkcjoq6xjMtsz0oQ8TwREpvJfeM/oG/TLjrAodK/rST+UqIdO1DPILGBX2NkoDDtvRJxzPuxnsxK3n+eH6+CzRuOtABjDYuxDuTgLl5rvrHyERwQYhxwIwOPva98ji1xog4uHWFz3n4TcXFSE0zdgwx9bdqj/OITL8bND/9sYpGtUrASoSLCr05PAZQ+UR49/g2vAD3PXu2voxIOa8D+bv9SrFtCcz2S/V0ija1zNfgSBGvt++7jkGzvIKHSZT1g9YxxQSyyYd6Q05/88yTBAq",
         "NPsGx2DfOxpDDzMIQMLbIFbiy+w5/AQ+SSji/Ei9tehEtEgrqLIi1cr1DiAxPu0pwQChQwE+M8ivx+A0WN36FiBVHPzI37MW/roUKhLoCuG98dNQqEEovEndZCfm2L7JzSkgvGbLMOT19jHTNMvfHCn6mb8F2DgCOezFsejjCw4iCiQrNyM4GsAi7uD5OPk3I0g23DXTAO0TGzTjuM8LKNfk7eXS9ztG1LnzRtNB31LRKCIm8BLOx9j+sPwJuekP0cHoCvH+7Dfwsg4oOBO6W9YUK9bVEesGEz7tLlXiA9PXDjrOzR3qyanC7aP53jjpsABN/h7XsBr3URbczLjaHTE+ugQh3xIpPAXp28HCvjAl1N7rJT3HuS06GSkluegpzerWzSDTOCj3cr8e8d0gFcomJTwYIh8Q4ekDb/322Ob4vwzw6wMD1RQhM8vZHe7u/izKpDVOwjIIwgi38jNdgRZOu/jNzjsb2/QZWB5T1fx1px885gw5+v0jz+wTWwwX"
+      ]
+    },
+    {
+      "id": "cb75dbe4ee03",
+      "publishedAt": "2026-12-21T13:05:27.784Z",
+      "title": "Die GGL wird zum 1.1.2027 gemeinsam durch Ronald Benter und Nadja Wierzejewski geführt",
+      "lang": "de",
+      "voices": 1,
+      "groups": [
+        "ggl",
+        "isaguide"
+      ],
+      "sources": [
+        {
+          "source": "ggl",
+          "url": "https://www.gluecksspiel-behoerde.de/de/news/die-ggl-wird-zum-1-1-2027-gemeinsam-durch-ronald-benter-und-nadja-wierzejewski-gefuehrt"
+        },
+        {
+          "source": "isaguide",
+          "url": "https://www.isa-guide.de/isa-gaming/die-ggl-wird-zum-1-1-2027-gemeinsam-durch-ronald-benter-und-nadja-wierzejewski-gefuehrt"
+        }
+      ],
+      "centroid": "WSbR0jrjH00CJj8HIcPeED/s5t038swcWiaaCD7KzeI7yB4lrw0x3bwUHyxgRssvy/bUKwII5sHP0cYIOdgDKhM2/iTPwdczB+8DGyYEFPDXztlA1ytQ5DQIMzzO072lzRgpAE64CJzSRQvNTaf7NQgygczd4yTDROHshsvBAiE0Eg4HDCoCQr/R9e3kDtcmIyFa3QzSNf8qHSTNDOEpErqhnOH99Usx5qTYOtUpCi3G30Zo1vGwxKr6vusS7vwq1KrfQcYCKigSzec4OwD+EN4AH+PrORHzFjfWHzD/Q8bkIB8B2Sjz66LO1MjfL1rE1bM34R3K0B7BNR25scHcBB1UrCEP80I3IUzFHcD+wwdc7/r4H23h1z4pKUNAzeA80rbE71SqIjnlC6IG4/Y5Dvj9ABMuOzwb++Y7ODhC28fT1AjJIFMLzjLuGumsasPJ0Di220Zb40cn7R6qohMxjhAX/z+W0Qc58SwEQj4EDe0ZzRE/rukrsdEa+ugyWT0y",
+      "vectors": [
+        "Xx/O1DjlIlP8IEILFcPYEzrt7eQ388wYXCmXC0bR0d89xR4hqw4z4LUVIjFcTsoozfTZL/wC6cPM0coEQdEALQ42/CnMwdQyB/AAIC0MFvDPzdhG1x9V5zAFLUTQ1MGh0xcnC1C0EZXVRAzPSafzOQ87hcve4ybDR9nsgcq8/Bs4Eg8HESoMPb7T+fPdBdonJR5g2gXROQM2IifWF9w0E7mhl98CAUky5pvXPNYgBynI2UJw0PCtwar5wO8S5v0vz6veOsUEKywLxeA3NwAAD97+IuPqOxbuGTrRIyv5R8nqIR0K3i3h56HP1MPjMVnL1Low3R+/1B2yLR+3r8fdCxhapCMV9j4xHlXJIMgIxwVg8/39Fm7c1zwmJjtHy+I51LPF8VKnGzbpA58A7Pc2DPoB/hApNToc/eA9Lj1H1cnK2QbKHVIJ1DLtD9+veLnNzziv5Uta20gt8yCjnBApkxMO+T2jyQY2+C4GP0EHCfQV0A5Ap+kquNMc/ew1VUAy",
+        "UCzV0TvjHEUGKzsDK8TkDULs4dg08c4fVSKfBjTEy+c3yx0otgst28USGiZiPM41zPfQJwcN5MDU0sQLMOAFJRg1/x7Sw9szB+8GFR79E/Hgz9s52DVJ4jcKNzPN1LqryRkq9Um9/6XQRAvOTqkDMQEogc7d4yHFP+rsj87ICCYvEg0GByj5RcPR8unrF9YkICRS4RHUMPwcFyDGAeYeEbykpOT36kov5q7bN9cvDTDH5Ude3fK1ya37vegQ9fwk2qvhRsgBJyQY1+43PQD8Ed4DG+TtNgv3EjLcGzQFPsTfHyH51iIF7qXP1s/dK1i/2K485RrWzh/ROxu8tb7b/iJMtx4J8UU6I0HDGbv0wQhW7fbzJ2nm2D4qK0k30N8+0bzF7VSvJzniEqcL3PU6D/f6ARQxQDwa+e03QDE74cfczwvKIVEMyy/vI/OsWs/H0ze+0z9Z7EMg5xy0qhY3jQ0fBj+N2gg76ygDQjoBD+cbyxM8t+srrNAX+OQuWTow"
       ]
     }
   ]
