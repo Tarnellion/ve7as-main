@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T12:48:33.358Z",
+  "updatedAt": "2026-12-23T12:25:09.378Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2555,6 +2555,26 @@
       "centroid": "VMi13CHKBzIqEUAjYL/k8Eqy3NskEs01AiP3HCTG1usoqkcNkt53pLoaKiBhPdNC5P/ENiZAUrPhwtv0TdYWFydgLjOk5s78Ec85WfTSHvG+ut0tuCdTpUXVP1zSrOLD2DRDCVjfIbadEA7QX8e3DkpDq933wvrTXebor+0ICSUIP1IPHT5YLOMPyAPZHrI1DTFf6FSBZdo+OR294dsMM6WprwbnvzhEusvONcka03vIWTUt5tuvuqPVrzA24ewhzLPkTN4cNQ4E4TcrMfnLQu9HMt3NIfLEKyudBSnTTLDVCyfd3/+8ArDb5c+5Mx7hzQAksDXLuRvELjak58biABBkjCAAQEJBSk3GCfoWyTdEr+7ENBTfzVMd60FR89Na3eDGqVawJjgVX8MgCBIjON874T00T0k6wc0EHu8ss/Wb1Nm8/T4B6CYZ/bXaQMEB6Re30xovww4V1fbdklkNgxnYyxb41UMV68kbMzhl8MoR0Bcw0BUSCcVC09YCMj1a",
       "vectors": [
         "VMi13CHKBzIqEUAjYL/k8Eqy3NskEs01AiP3HCTG1usoqkcNkt53pLoaKiBhPdNC5P/ENiZAUrPhwtv0TdYWFydgLjOk5s78Ec85WfTSHvG+ut0tuCdTpUXVP1zSrOLD2DRDCVjfIbadEA7QX8e3DkpDq933wvrTXebor+0ICSUIP1IPHT5YLOMPyAPZHrI1DTFf6FSBZdo+OR294dsMM6WprwbnvzhEusvONcka03vIWTUt5tuvuqPVrzA24ewhzLPkTN4cNQ4E4TcrMfnLQu9HMt3NIfLEKyudBSnTTLDVCyfd3/+8ArDb5c+5Mx7hzQAksDXLuRvELjak58biABBkjCAAQEJBSk3GCfoWyTdEr+7ENBTfzVMd60FR89Na3eDGqVawJjgVX8MgCBIjON874T00T0k6wc0EHu8ss/Wb1Nm8/T4B6CYZ/bXaQMEB6Re30xovww4V1fbdklkNgxnYyxb41UMV68kbMzhl8MoR0Bcw0BUSCcVC09YCMj1a"
+      ]
+    },
+    {
+      "id": "461433b7fa71",
+      "publishedAt": "2026-12-23T12:25:09.377Z",
+      "title": "Illegale website die zich voordeed als KiKa-loterij uit de lucht gehaald",
+      "lang": "nl",
+      "voices": 1,
+      "groups": [
+        "ksa"
+      ],
+      "sources": [
+        {
+          "source": "ksa",
+          "url": "https://kansspelautoriteit.nl/illegale-website-die-zich-voordeed-als-kika-loterij-uit-de-lucht-gehaald"
+        }
+      ],
+      "centroid": "UPOzwzDmHTMhAiYVUf7TMjjn6uce+9sQRDr+ISC21voqvCMSrrwmzsoY/FFXJ+04tO4XTu4US6buv+AjTQUf/EEoCR+B1vAGFdD+PjAJFuncwsIc0S4oulTWJ2Tk3tTB7h4k7lLTNvndRTnRLbXQLU4Ho+374CTHY+XGwur0NDpA6wAvF1UfUb33/+rdFtUXEyFS6Rf+StxFPjnq+eUnJaz2uePv9isyyNThDdQ4vHHVHTgA7su1t9r1sNgBrcwivZbcLd4aDBAf2kkqWvrTRL4kL+zgLNvdRwXBMj/RLajaDgr90wzfw8jT7q39EA3jxfIB6mLq1C/8TTDD19u3ICkrzxpD7jLzGRHZ4O72sCsW2QET9hD37wQfLi5b4M4y3vPP5xfdJPjXPN0lDLoHFb0HBBEPJC0zwOoTaPcwqdTS1gzjHhPx+yj5Fr7jOKv1+RivwhEnqSIKyAnUkkMfsxsdujDG9iQ+xd37aTk68BoQ1SIt7AoN+fIn79ocGjIn",
+      "vectors": [
+        "UPOzwzDmHTMhAiYVUf7TMjjn6uce+9sQRDr+ISC21voqvCMSrrwmzsoY/FFXJ+04tO4XTu4US6buv+AjTQUf/EEoCR+B1vAGFdD+PjAJFuncwsIc0S4oulTWJ2Tk3tTB7h4k7lLTNvndRTnRLbXQLU4Ho+374CTHY+XGwur0NDpA6wAvF1UfUb33/+rdFtUXEyFS6Rf+StxFPjnq+eUnJaz2uePv9isyyNThDdQ4vHHVHTgA7su1t9r1sNgBrcwivZbcLd4aDBAf2kkqWvrTRL4kL+zgLNvdRwXBMj/RLajaDgr90wzfw8jT7q39EA3jxfIB6mLq1C/8TTDD19u3ICkrzxpD7jLzGRHZ4O72sCsW2QET9hD37wQfLi5b4M4y3vPP5xfdJPjXPN0lDLoHFb0HBBEPJC0zwOoTaPcwqdTS1gzjHhPx+yj5Fr7jOKv1+RivwhEnqSIKyAnUkkMfsxsdujDG9iQ+xd37aTk68BoQ1SIt7AoN+fIn79ocGjIn"
       ]
     }
   ]
