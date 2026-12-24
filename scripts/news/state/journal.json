@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T12:25:09.378Z",
+  "updatedAt": "2026-12-24T12:35:39.309Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2575,6 +2575,32 @@
       "centroid": "UPOzwzDmHTMhAiYVUf7TMjjn6uce+9sQRDr+ISC21voqvCMSrrwmzsoY/FFXJ+04tO4XTu4US6buv+AjTQUf/EEoCR+B1vAGFdD+PjAJFuncwsIc0S4oulTWJ2Tk3tTB7h4k7lLTNvndRTnRLbXQLU4Ho+374CTHY+XGwur0NDpA6wAvF1UfUb33/+rdFtUXEyFS6Rf+StxFPjnq+eUnJaz2uePv9isyyNThDdQ4vHHVHTgA7su1t9r1sNgBrcwivZbcLd4aDBAf2kkqWvrTRL4kL+zgLNvdRwXBMj/RLajaDgr90wzfw8jT7q39EA3jxfIB6mLq1C/8TTDD19u3ICkrzxpD7jLzGRHZ4O72sCsW2QET9hD37wQfLi5b4M4y3vPP5xfdJPjXPN0lDLoHFb0HBBEPJC0zwOoTaPcwqdTS1gzjHhPx+yj5Fr7jOKv1+RivwhEnqSIKyAnUkkMfsxsdujDG9iQ+xd37aTk68BoQ1SIt7AoN+fIn79ocGjIn",
       "vectors": [
         "UPOzwzDmHTMhAiYVUf7TMjjn6uce+9sQRDr+ISC21voqvCMSrrwmzsoY/FFXJ+04tO4XTu4US6buv+AjTQUf/EEoCR+B1vAGFdD+PjAJFuncwsIc0S4oulTWJ2Tk3tTB7h4k7lLTNvndRTnRLbXQLU4Ho+374CTHY+XGwur0NDpA6wAvF1UfUb33/+rdFtUXEyFS6Rf+StxFPjnq+eUnJaz2uePv9isyyNThDdQ4vHHVHTgA7su1t9r1sNgBrcwivZbcLd4aDBAf2kkqWvrTRL4kL+zgLNvdRwXBMj/RLajaDgr90wzfw8jT7q39EA3jxfIB6mLq1C/8TTDD19u3ICkrzxpD7jLzGRHZ4O72sCsW2QET9hD37wQfLi5b4M4y3vPP5xfdJPjXPN0lDLoHFb0HBBEPJC0zwOoTaPcwqdTS1gzjHhPx+yj5Fr7jOKv1+RivwhEnqSIKyAnUkkMfsxsdujDG9iQ+xd37aTk68BoQ1SIt7AoN+fIn79ocGjIn"
+      ]
+    },
+    {
+      "id": "fe4d435965c3",
+      "publishedAt": "2026-12-24T12:35:39.308Z",
+      "title": "New York Gov. Hochul announces $55m problem gambling treatment funding",
+      "lang": "en",
+      "voices": 2,
+      "groups": [
+        "sbc",
+        "gamblingnews"
+      ],
+      "sources": [
+        {
+          "source": "sbcamericas",
+          "url": "https://sbcamericas.com/2026/12/23/new-york-gov-hochul-gambling-treatment"
+        },
+        {
+          "source": "gamblingnews",
+          "url": "https://www.gamblingnews.com/news/new-york-pledges-55m-to-expand-problem-gambling-services"
+        }
+      ],
+      "centroid": "QhnjyFT8TCtYHlweNqrBDU6w2sUwuP9HaFDq61Ww1tUgkDY5qc1Fz+ILH0FCENU6tO/RL+ZDP8qkz7fuRyvVHDhMIC+x+rtQ/Pc3Sw+/OMiir+pHrUEwu1LxUSfGxKuroDQ9yE3eRK7EM/fERrTCCywHtejO3UnoW96zw84KKC1B+gopKxVyac4V79QFVckXUUJS+iXvHfrfJVrZttMnFK7bn93M1lBQzsDQMdE5xzHlIkpA2v252cvPmRAdrtcWrJ3YN88aSTE1wDAVHe/VP/AlIY7QIRH01zngD33KJ8bLbDG8zizv3sTxjtPp9Db9tuAqzBrktfYIRhmZuZPw8ipTtwZL0i5INgPR38TnvRRZ3M7c4Fuk2UopGjJb2NlX6NC7zgTeXy4EQND39fQkLLQiIy8aI0wJ++H4NPQlzr7ZrBLZCiHkyBn+MMmkU8nkESfRvSYw2TQPvCW/xSJLgRkw7j6cxU5jq+8mND898B090Ccs5tr029tm3AUPLzQg",
+      "vectors": [
+        "QB7qzEf6RyZPIlcbJ63GDk3B2sEfx/44aE7n30y42NMYjTU5sso4290OHDs0GNU/vufQKtc7LM2v07/2TyjFHi5CHCqzCMFQBfctRhO8L8urseBIszAuwFX8QjPTw6mzrC9B1j3cPajPMPbVObzKFDcLw+bN3EXtYuCt0tAQHydGAAQbKwVvZscU9dkESsMQQDxPAiXqHPrmL1rXwNYmFq3Znd3R4U5GyMrIKeA6yjXhI1I+1wGy2NXWnw8Utd0fq6XVPtgkTC02xy8NH+rTOfscJKDUHBP01TjuF3/IL8vIYC+2yybr38z3kNft9CT4oOguyCXrsP8LPxCaxZz/9zBZwAtN0D45NPvW38vqxytY39Pc51et4lAoGC1WzttW78/D0P/lYCz/Pc309PcXLrgiJiMZF0oJ/OT4O/gk1cLerQ7WDyDmyQr7McmtQdfaHCbSzB0l1isUtCHJxB1CgRcd9TGfz01SrgUdKzM59iE1yCUr6+X1199b4P8GIzIa",
+        "QBLdx17+Ti5dGFwgQ6q+C0yj280/rABTY0/v+Vqs19smmTQ2pNNPxOkHIUVNCNcxrfnUMfhHUMqczbTlOizpF0BSIzG07LhN8vc+TArFP8edsvZCq1AwuErmXRi8x7GmlzY2u1riSLi7M/e1UbC8AR8BqevS30rkUN+8ts8DMDE58xE1KSVxZ9kV6tEFXtMdX0ZS8SP1HfraGFXer9IlErLfpt7JzE1W2LjaNsQ1xyrrHz4/3vnF3MPKlxEmqdEMsZreK8cOQzIxuy4dGvXaQ+YuG4HNJQ7z2zfTBXTQHsTRczHG0zHz373sktDn9EcC0tkj0g3evu0ESiGdsY/h7CFJsQFF1xtUNQzO4b/ltvpW28zd2luf0EEoGzRc5tlU4NO3zgjXWi0KQdb79/EwJ7MgHjkaLkoJ+d/5KfAkyL3WrxbfAyHkyicBLcugY73wAyXTry463jsKySe3ySVQhxtB6Emdvk1xrdctPEo+7BdD3Ccr4tHz4dhs2QsYOTMk"
       ]
     }
   ]
