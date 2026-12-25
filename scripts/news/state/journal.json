@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T12:35:39.309Z",
+  "updatedAt": "2026-12-25T12:20:51.262Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2601,6 +2601,38 @@
       "vectors": [
         "QB7qzEf6RyZPIlcbJ63GDk3B2sEfx/44aE7n30y42NMYjTU5sso4290OHDs0GNU/vufQKtc7LM2v07/2TyjFHi5CHCqzCMFQBfctRhO8L8urseBIszAuwFX8QjPTw6mzrC9B1j3cPajPMPbVObzKFDcLw+bN3EXtYuCt0tAQHydGAAQbKwVvZscU9dkESsMQQDxPAiXqHPrmL1rXwNYmFq3Znd3R4U5GyMrIKeA6yjXhI1I+1wGy2NXWnw8Utd0fq6XVPtgkTC02xy8NH+rTOfscJKDUHBP01TjuF3/IL8vIYC+2yybr38z3kNft9CT4oOguyCXrsP8LPxCaxZz/9zBZwAtN0D45NPvW38vqxytY39Pc51et4lAoGC1WzttW78/D0P/lYCz/Pc309PcXLrgiJiMZF0oJ/OT4O/gk1cLerQ7WDyDmyQr7McmtQdfaHCbSzB0l1isUtCHJxB1CgRcd9TGfz01SrgUdKzM59iE1yCUr6+X1199b4P8GIzIa",
         "QBLdx17+Ti5dGFwgQ6q+C0yj280/rABTY0/v+Vqs19smmTQ2pNNPxOkHIUVNCNcxrfnUMfhHUMqczbTlOizpF0BSIzG07LhN8vc+TArFP8edsvZCq1AwuErmXRi8x7GmlzY2u1riSLi7M/e1UbC8AR8BqevS30rkUN+8ts8DMDE58xE1KSVxZ9kV6tEFXtMdX0ZS8SP1HfraGFXer9IlErLfpt7JzE1W2LjaNsQ1xyrrHz4/3vnF3MPKlxEmqdEMsZreK8cOQzIxuy4dGvXaQ+YuG4HNJQ7z2zfTBXTQHsTRczHG0zHz373sktDn9EcC0tkj0g3evu0ESiGdsY/h7CFJsQFF1xtUNQzO4b/ltvpW28zd2luf0EEoGzRc5tlU4NO3zgjXWi0KQdb79/EwJ7MgHjkaLkoJ+d/5KfAkyL3WrxbfAyHkyicBLcugY73wAyXTry463jsKySe3ySVQhxtB6Emdvk1xrdctPEo+7BdD3Ccr4tHz4dhs2QsYOTMk"
+      ]
+    },
+    {
+      "id": "2d8e47552825",
+      "publishedAt": "2026-12-25T12:20:51.261Z",
+      "title": "Italy s supplier register clears committee as Chamber questions €50 million estimate",
+      "lang": "en",
+      "voices": 3,
+      "groups": [
+        "igamingbusiness",
+        "sbc",
+        "isaguide"
+      ],
+      "sources": [
+        {
+          "source": "igamingbusiness",
+          "url": "https://igamingbusiness.com/legal-compliance/italys-supplier-register-clears-committee-as-chamber-questions-e50-million-estimate"
+        },
+        {
+          "source": "casinobeats",
+          "url": "https://casinobeats.com/2026/12/22/italys-supplier-register-nears-final-vote-as-chambers-own-analysts-query-e50m-forecast"
+        },
+        {
+          "source": "isaguide",
+          "url": "https://www.isa-guide.de/english-news/italy-plans-e20000-per-platform-fee-for-online-gambling-suppliers"
+        }
+      ],
+      "centroid": "LArIsyfxMTQ+CFUETdP9LEfC7J8P3vAXMz3B8xSdxuw4qDEftcZM1M4RKVI/GOI2utbEOfghItTNsb4LXBn1JUgeDza29dBB+7keMx/oIbuywAA+zBMsyjXwJUH9xci22kEvvFnBN57UHwHEOsXmCF8Rm9bxwS/ZM/vG1L0BGjRG1hMoK0E+Wu4J4LzsMRMqSyRT8CbsLOEAJDPgu+MTMbXXofnJ6Dg81e3FJe1EzzXjJVU03+Pa1svQvyH+5tE3r6rLOOY7LCkI4hAFKhLiSO44++TGQR8PFzDxFGLxM87aKTCk0jHqEaKgxcwH9QTqs+wo4TPrtf74SiWxz7vqKDArvDAg+UUiQhvey9PatSBX48rf+UjNwVn6NSRd1+Q6987Y1jH/VEz7MdwGEuQnDMgmIzf+EjEX2/AeQPc7xMfJwuLqMSIM3iXkIcOxGdHtGSid1jgIzBfm1gfr+QFSgS8e3TKU+zAvyeITRzBC3+02uRUx/PMMztgo4sIhKS0u",
+      "vectors": [
+        "MxXPxyboNkQ/Ekr+N8kLGzTD9qsS3AUcMR2/7hWr0vs3rxoTu9Yv7s4JEUc2G+44ydDIKvwUJOrQxsIRUwnuIToK+ju59NUz/b0iOCT3JsfKwwwt2wpHzjLwDkQJz+S63TEgwjzIRK/VJfbRJtzVDFwOu+Ln1CXULQXd0tbzBzBF8AkkGi0wReIG487tLg0YSSlQ5yP9JN8GJi3r2uIQKb/cuuPp8y002fXaI+lA2zfqJUI01+Hb4tvbvQ0P/NYxv7e+QOM7MCP67wb7LAwCMQQ5+9rMPBQECSz7IFPuMMrtKyy07CHoB7m23sb19RD5ve8sACvsuwHkTSeu4dPYJR4kwzQZ90AgMBLk0N/SuiZG8dDc7jXIw1QLMxhK1uAwC8Hl5TkAOjfsI80GA+saDcsfHRzwGS0P5/YeNQQ+wtDGy+PcIx0l7hTYJ8mtIs/vECWm4zkNygnv2wDh+fg+gTIV7CmmAi8q1u4fMCIx3vQs1vwb+PL/1twk5NQRFS0t",
+        "Jg7NoyYGPSAk/VUIWdTzLDTA558J3/ASKlG27hqixus1oSonuadV2ssVM0w/KN4jssm+Pv8HKeTercgMVhz3Jj4YGj/ECMhC9cETOxrzFqrCzwBR0hoZ0Dn1KkgEyce7zU8/wWC+LpvUEgLPNcPlFGsLocv4xy/lLfrJ0a4EDjNAyhMeHj43X/QT58DhJh0lWSFT4yvnL9j8LyzqsOgRLK3TmgC8+z1A1vTGJe9JxC3hHlwq3Obv17DDyDj18egwu7HLKPIvKyYG2Bv+KRHSPeA/9urFQiUQHi7mClz3K9HeEh+rvybrGJWRxNQW7vfdtekqzyfktfv4Ny67xLb3KTgwvT0b90ofPDDgz8rnuhdZ4MjpBUHfuFDtHh5f3Ng/+9fFzTf4U1b4Mf4JI+QoF8IiGk0BDykozO4cPu042cXgsOThLTD/5DvtFc6yF9rrKCSa0CP8uyPjywoCAgxXgTogzTWmACtE0cwBTkI4y+RBryE0BfoN0+En7sc7KzQv",
+        "IvjHuSPqGC1KB1QETeX4NmHO6aUP5tsTNkPbAAuaw98ztkogt91XuNkTMlU9/908vfHPPO1FE7DCq7wDXCX9Ilg4Gh6y5dtE/7kfHBfRIsqTuPMzvhQXyCrtNCnowLG86jsnvWTIJ5/aHg2zTbj+9UQXgtv5sDHbOPO04bwQODBByxovRk9MXfj/27H6OAs+MxtGCR3gLPH9ETjOruUWNb7enA67zDU22N+1H/I11THgJlU18enKzt/axhzzxr06oKPlNeM9IC0Y5A4XIBXRYeYlAvDKOyAYHi/yDmnwNtvGNj2Z0EbuFKaltdML/gLps/AZ1T71u/0QShK3zbH1IzYnvhYn/TsgTwvdzdXetx1Z28/f+1rL1Ff1RjJg2vs23d7j1hoFZEwSOtEBEOEv/9QsLDYLCjYM5O4cQvQwvMm/1uUIPhT5yxvvIL3EC9TxESim1EEN6xfl5Avi7wFWmRYi4jGB8C4Xu/ATTiZU+/MrrSQ/9/AYytEm2bMVOB8l"
       ]
     }
   ]
