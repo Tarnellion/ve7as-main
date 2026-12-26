@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T12:20:51.262Z",
+  "updatedAt": "2026-12-26T11:46:52.395Z",
   "dedupWindowDays": 120,
   "entries": [
     {
@@ -2633,6 +2633,32 @@
         "MxXPxyboNkQ/Ekr+N8kLGzTD9qsS3AUcMR2/7hWr0vs3rxoTu9Yv7s4JEUc2G+44ydDIKvwUJOrQxsIRUwnuIToK+ju59NUz/b0iOCT3JsfKwwwt2wpHzjLwDkQJz+S63TEgwjzIRK/VJfbRJtzVDFwOu+Ln1CXULQXd0tbzBzBF8AkkGi0wReIG487tLg0YSSlQ5yP9JN8GJi3r2uIQKb/cuuPp8y002fXaI+lA2zfqJUI01+Hb4tvbvQ0P/NYxv7e+QOM7MCP67wb7LAwCMQQ5+9rMPBQECSz7IFPuMMrtKyy07CHoB7m23sb19RD5ve8sACvsuwHkTSeu4dPYJR4kwzQZ90AgMBLk0N/SuiZG8dDc7jXIw1QLMxhK1uAwC8Hl5TkAOjfsI80GA+saDcsfHRzwGS0P5/YeNQQ+wtDGy+PcIx0l7hTYJ8mtIs/vECWm4zkNygnv2wDh+fg+gTIV7CmmAi8q1u4fMCIx3vQs1vwb+PL/1twk5NQRFS0t",
         "Jg7NoyYGPSAk/VUIWdTzLDTA558J3/ASKlG27hqixus1oSonuadV2ssVM0w/KN4jssm+Pv8HKeTercgMVhz3Jj4YGj/ECMhC9cETOxrzFqrCzwBR0hoZ0Dn1KkgEyce7zU8/wWC+LpvUEgLPNcPlFGsLocv4xy/lLfrJ0a4EDjNAyhMeHj43X/QT58DhJh0lWSFT4yvnL9j8LyzqsOgRLK3TmgC8+z1A1vTGJe9JxC3hHlwq3Obv17DDyDj18egwu7HLKPIvKyYG2Bv+KRHSPeA/9urFQiUQHi7mClz3K9HeEh+rvybrGJWRxNQW7vfdtekqzyfktfv4Ny67xLb3KTgwvT0b90ofPDDgz8rnuhdZ4MjpBUHfuFDtHh5f3Ng/+9fFzTf4U1b4Mf4JI+QoF8IiGk0BDykozO4cPu042cXgsOThLTD/5DvtFc6yF9rrKCSa0CP8uyPjywoCAgxXgTogzTWmACtE0cwBTkI4y+RBryE0BfoN0+En7sc7KzQv",
         "IvjHuSPqGC1KB1QETeX4NmHO6aUP5tsTNkPbAAuaw98ztkogt91XuNkTMlU9/908vfHPPO1FE7DCq7wDXCX9Ilg4Gh6y5dtE/7kfHBfRIsqTuPMzvhQXyCrtNCnowLG86jsnvWTIJ5/aHg2zTbj+9UQXgtv5sDHbOPO04bwQODBByxovRk9MXfj/27H6OAs+MxtGCR3gLPH9ETjOruUWNb7enA67zDU22N+1H/I11THgJlU18enKzt/axhzzxr06oKPlNeM9IC0Y5A4XIBXRYeYlAvDKOyAYHi/yDmnwNtvGNj2Z0EbuFKaltdML/gLps/AZ1T71u/0QShK3zbH1IzYnvhYn/TsgTwvdzdXetx1Z28/f+1rL1Ff1RjJg2vs23d7j1hoFZEwSOtEBEOEv/9QsLDYLCjYM5O4cQvQwvMm/1uUIPhT5yxvvIL3EC9TxESim1EEN6xfl5Avi7wFWmRYi4jGB8C4Xu/ATTiZU+/MrrSQ/9/AYytEm2bMVOB8l"
+      ]
+    },
+    {
+      "id": "0ee020342f25",
+      "publishedAt": "2026-12-26T11:46:52.395Z",
+      "title": "Churchill Downs Sells Two Regional Casinos for $940M",
+      "lang": "en",
+      "voices": 2,
+      "groups": [
+        "casinoorg",
+        "gamblingnews"
+      ],
+      "sources": [
+        {
+          "source": "casinoorg",
+          "url": "https://www.casino.org/news/churchill-downs-sells-two-regional-casinos-for-940m"
+        },
+        {
+          "source": "gamblingnews",
+          "url": "https://www.gamblingnews.com/news/almost-1-billion-churchill-downs-sells-two-casinos-to-clairvest"
+        }
+      ],
+      "centroid": "PQvP1CrXLTJBJDofPc3JIC62tNQTBP5gJSy+FDm/3dseyS41yuARqc4ULCk6H88l3e3XUAA1HrrEwdwOLOUUFzA5OhnN08MjB/E4HyblIe+Wu+k84kkLrErjLSvL17G6xjcgw3rdP8PlKCHsUsPbCx4sscQGtyLyQ+q0vQr8FBU04hMcERYPOtT08OLzN/4YIEtz4iYKD+L1BkfHvcUPO87l0/XX4W5HzeTrEcxN2TLJIAco0+rM5c7dsgoV2ecg0rjbKMsxOUEgyzkSOhDUXOIAJcXfGebqI/YMG0TnLK/HMFLC5PXSxbO85tb0+krY0OU00T24yvTKTQraxpDHLlEl3As6zC5AUPT82ab5xBg34rje9zzJ2kIXRixJ5dUL17TL4SvrNyjlLdE5AdwlIekK8isLIDPyyfUrWQwc89/g2BHLEhEExjYfPfq7Cc3vNhmnzgL49SYB7g4E2SZ1gQNE5fbF4igqu9cqRUdC4f1GzjBDCBUX5+IdxsACOgcV",
+      "vectors": [
+        "SwzE0CnfKjJOKD0oSLrCISq2vdQQB/9tIx60FEG01d0c1yczwuocqcwaJTw6Jd0h1e7PZfw+G7bHxNgaH+QVFDA1Oi7NxLMmA/orFzr2JvGcuvQ17VAYoz7pNS/Q1ayswTMjun/cR8HlNTTtXcjKEBsaqr33rirmRuSouAACEA832xQqDhEcQtPs5eP1NvEQMlJ63BcOCeP0CFPNwsUcMNbf1wXk6XU3vN3uDs5N2jG7HBUqyOzX9dnYmgsc3Oody7rmK8ksQUIozjEROAzMYdL4Kr7XH+LsGPYPGVTgLKzGQlG/4fLZwK+05tYP7ULMwOU6zzajyQStShrgx4rAOksszxY8zDpIZO383afutCAx7bro9j7L0UkbQipm4s8Dzri+4Cr2QC/sOcs6DMwWJdb/BCcgEDf5vgInXPoj/+bS0BO8Hgv+w0EePwC8Ccv4NB2xxwjx4C0M6AUD1SxqggRP5/vFySozs8oxTUNS6AVJxDNJAQ4O49cXurYFPQEZ",
+        "MAra1yvQMDI1ITcYM9/PHzK2rdUWAf5UJjjIFDLK5tofvTU30dcHq9APMhg5GsIo5ezfPAQuIL7Cv+ACN+YTGTA8OQfN4dIgC+pEJhTXHe2Rvd9B2UIAtFTdJijG2bfIyjsdy3bfOMbmHBDrSL7rBiA8t8sTwBr8P/C+whT2Fxsx6RMQFBoDMtX7+eLxNwkfEERt6DQHFeL2BDzBucUDRMfrz+fM2mdV3OvoFMtM1zPWI/sm3enC18TixwkP1uUi2LfRJc01MUAZyD8SOxXcWPEHIM3mFOnoLPUJHDbuLLLHH1PE5/fMybfD59fcBVDk3+Yt0kPKy+bjT/zUxpXNI1Ye6AE5zSI5Pvr81qYC0hE82LbV+TrI4jwUSSwv59oS37HX4SzhLiHeIdc49+ozHvoU4y74LjDt0+kvVhsU6dns3w/ZCBcLyCsgPPS7Cc/nNxWd1fv+ByD29BUF3SF+gQI55PHF+CUhw+MjPks02vRD1y09Dxof6+0j0soANgsR"
       ]
     }
   ]
